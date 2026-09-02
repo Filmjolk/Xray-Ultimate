@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "minecraft:block/xray/chiseled_copper"
+      "model": "minecraft:block/chiseled_copper"
     }
   }
 }

@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/solid_all",
-  "textures": {
-    "all": "pixelmon:block/ore/deepslate_platinum_ore"
-  }
-}
