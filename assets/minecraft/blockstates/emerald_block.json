@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/emerald_block" }
+        "": { "model": "minecraft:block/emerald_block" }
     }
 }

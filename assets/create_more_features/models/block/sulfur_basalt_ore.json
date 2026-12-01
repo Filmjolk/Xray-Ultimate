@@ -1,5 +1,5 @@
 {
-  "parent": "block/solid",
+  "parent": "minecraft:block/solid",
   "textures": {
     "down": "create_more_features:block/sulfur_basalt_ore_top",
     "up": "create_more_features:block/sulfur_basalt_ore_top",
@@ -9,5 +9,5 @@
     "west": "create_more_features:block/basalt_sulfur_ore_side",
     "particle": "create_more_features:block/sulfur_basalt_ore_top"
   },
-  "render_type": "solid"
+  "render_type": "minecraft:solid"
 }

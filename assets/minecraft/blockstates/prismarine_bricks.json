@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/prismarine_bricks" }
+        "": { "model": "minecraft:block/xray/prismarine_bricks" }
     }
 }

@@ -1,5 +1,5 @@
 {
-    "parent": "block/xray/cube_column",
+    "parent": "minecraft:block/xray/cube_column",
     "textures": {
         "end": "upgrade_aquatic:block/river_log_top",
         "side": "upgrade_aquatic:block/river_log"

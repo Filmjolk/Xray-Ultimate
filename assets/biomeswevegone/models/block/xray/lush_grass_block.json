@@ -1,5 +1,5 @@
 {
-  "parent": "block/block",
+  "parent": "minecraft:block/block",
   "textures": {
     "particle": "biomeswevegone:block/lush_dirt",
     "bottom": "biomeswevegone:block/lush_dirt",

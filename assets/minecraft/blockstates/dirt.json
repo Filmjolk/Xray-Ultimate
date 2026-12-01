@@ -1,10 +1,10 @@
 {
     "variants": {
         "": [
-            { "model": "block/xray/dirt" },
-            { "model": "block/xray/dirt", "y": 90 },
-            { "model": "block/xray/dirt", "y": 180 },
-            { "model": "block/xray/dirt", "y": 270 }
+            { "model": "minecraft:block/xray/dirt" },
+            { "model": "minecraft:block/xray/dirt", "y": 90 },
+            { "model": "minecraft:block/xray/dirt", "y": 180 },
+            { "model": "minecraft:block/xray/dirt", "y": 270 }
         ]
     }
 }

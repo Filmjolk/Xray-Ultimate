@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/polished_andesite" }
+        "": { "model": "minecraft:block/xray/polished_andesite" }
     }
 }

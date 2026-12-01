@@ -1,5 +1,5 @@
 {
-    "parent": "block/xray/slab_top",
+    "parent": "minecraft:block/xray/slab_top",
     "textures": {
         "bottom": "tetra:block/forged_platform_bottom",
         "top": "tetra:block/forged_platform_alternate",

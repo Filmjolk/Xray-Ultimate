@@ -1,6 +1,6 @@
 {
     "variants": {
-        "snowy=false": { "model": "block/xray/podzol" },
-        "snowy=true": { "model": "block/xray/grass_block_snow" }
+        "snowy=false": { "model": "minecraft:block/xray/podzol" },
+        "snowy=true": { "model": "minecraft:block/xray/grass_block_snow" }
     }
 }

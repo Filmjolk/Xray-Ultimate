@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/dried_kelp_block" }
+        "": { "model": "minecraft:block/xray/dried_kelp_block" }
     }
 }

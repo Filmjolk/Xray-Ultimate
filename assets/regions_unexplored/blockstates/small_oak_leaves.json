@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "block/xray/oak_leaves"
+      "model": "minecraft:block/xray/oak_leaves"
     }
   }
 }

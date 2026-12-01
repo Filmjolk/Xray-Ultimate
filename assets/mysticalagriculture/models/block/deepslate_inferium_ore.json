@@ -1,16 +1,17 @@
 {
-  "parent": "block/block",
+  "parent": "minecraft:block/block",
   "render_type": "minecraft:cutout",
   "textures": {
-    "all": "block/deepslate",
+    "all": "minecraft:block/deepslate",
     "overlay": "mysticalagriculture:block/inferium_ore",
-    "particle": "block/deepslate"
+    "particle": "minecraft:block/deepslate"
   },
   "elements": [
     {
 					"neoforge_data": {
                 "block_light": 15,
                 "sky_light": 15      },
+      "light_emission": 15,
       "from": [ 0, 0, 0 ],
       "to": [ 16, 16, 16 ],
       "faces": {
@@ -26,6 +27,7 @@
 					"neoforge_data": {
                 "block_light": 15,
                 "sky_light": 15      },
+      "light_emission": 15,
       "from": [ 0, 0, 0 ],
       "to": [ 16, 16, 16 ],
       "faces": {

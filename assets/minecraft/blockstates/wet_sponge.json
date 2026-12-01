@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/wet_sponge" }
+        "": { "model": "minecraft:block/xray/wet_sponge" }
     }
 }

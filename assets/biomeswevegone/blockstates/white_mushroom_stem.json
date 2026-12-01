@@ -2,7 +2,7 @@
   "multipart": [
     {
       "when": {
-        "north": true
+        "north": "true"
       },
       "apply": {
         "model": "biomeswevegone:block/xray/white_mushroom_stem"
@@ -10,7 +10,7 @@
     },
     {
       "when": {
-        "east": true
+        "east": "true"
       },
       "apply": {
         "model": "biomeswevegone:block/xray/white_mushroom_stem",
@@ -20,7 +20,7 @@
     },
     {
       "when": {
-        "south": true
+        "south": "true"
       },
       "apply": {
         "model": "biomeswevegone:block/xray/white_mushroom_stem",
@@ -30,7 +30,7 @@
     },
     {
       "when": {
-        "west": true
+        "west": "true"
       },
       "apply": {
         "model": "biomeswevegone:block/xray/white_mushroom_stem",
@@ -40,7 +40,7 @@
     },
     {
       "when": {
-        "up": true
+        "up": "true"
       },
       "apply": {
         "model": "biomeswevegone:block/xray/white_mushroom_stem",
@@ -50,7 +50,7 @@
     },
     {
       "when": {
-        "down": true
+        "down": "true"
       },
       "apply": {
         "model": "biomeswevegone:block/xray/white_mushroom_stem",
@@ -60,58 +60,58 @@
     },
     {
       "when": {
-        "north": false
+        "north": "false"
       },
       "apply": {
-        "model": "block/xray/mushroom_block_inside"
+        "model": "minecraft:block/xray/mushroom_block_inside"
       }
     },
     {
       "when": {
-        "east": false
+        "east": "false"
       },
       "apply": {
-        "model": "block/xray/mushroom_block_inside",
+        "model": "minecraft:block/xray/mushroom_block_inside",
         "y": 90,
         "uvlock": false
       }
     },
     {
       "when": {
-        "south": false
+        "south": "false"
       },
       "apply": {
-        "model": "block/xray/mushroom_block_inside",
+        "model": "minecraft:block/xray/mushroom_block_inside",
         "y": 180,
         "uvlock": false
       }
     },
     {
       "when": {
-        "west": false
+        "west": "false"
       },
       "apply": {
-        "model": "block/xray/mushroom_block_inside",
+        "model": "minecraft:block/xray/mushroom_block_inside",
         "y": 270,
         "uvlock": false
       }
     },
     {
       "when": {
-        "up": false
+        "up": "false"
       },
       "apply": {
-        "model": "block/xray/mushroom_block_inside",
+        "model": "minecraft:block/xray/mushroom_block_inside",
         "x": 270,
         "uvlock": false
       }
     },
     {
       "when": {
-        "down": false
+        "down": "false"
       },
       "apply": {
-        "model": "block/xray/mushroom_block_inside",
+        "model": "minecraft:block/xray/mushroom_block_inside",
         "x": 90,
         "uvlock": false
       }

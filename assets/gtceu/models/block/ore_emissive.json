@@ -5,7 +5,7 @@
   },
   "children": {
     "base_stone": {
-      "render_type": "solid",
+      "render_type": "minecraft:solid",
 	    "elements": [
         {
 		"light_emission": 15,
@@ -26,11 +26,11 @@
 	]
     },
     "ore_texture": {
-      "parent": "block/block",
+      "parent": "minecraft:block/block",
       "textures": {
         "particle": "#layer0"
       },
-      "render_type": "translucent",
+      "render_type": "minecraft:translucent",
       "elements": [
         {
 		"light_emission": 15,

@@ -1,5 +1,5 @@
 {
-    "parent": "block/xray/leaves",
+    "parent": "minecraft:block/xray/leaves",
     "textures": {
         "all": "upgrade_aquatic:block/river_leaves"
     }

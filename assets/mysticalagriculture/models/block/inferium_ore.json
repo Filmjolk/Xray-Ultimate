@@ -11,6 +11,7 @@
 				"neoforge_data": {
                 "block_light": 15,
                 "sky_light": 15      },
+      "light_emission": 15,
       "from": [ 0, 0, 0 ],
       "to": [ 16, 16, 16 ],
       "faces": {
@@ -26,6 +27,7 @@
 				"neoforge_data": {
                 "block_light": 15,
                 "sky_light": 15      },
+      "light_emission": 15,
       "from": [ 0, 0, 0 ],
       "to": [ 16, 16, 16 ],
       "faces": {

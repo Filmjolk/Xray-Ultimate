@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/bookshelf" }
+        "": { "model": "minecraft:block/xray/bookshelf" }
     }
 }

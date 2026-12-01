@@ -1,5 +1,5 @@
 {
-  "parent": "block/xray/cube",
+  "parent": "minecraft:block/xray/cube",
   "textures": {
     "down": "regions_unexplored:block/redwood_log_top",
     "up": "regions_unexplored:block/redwood_log_top",

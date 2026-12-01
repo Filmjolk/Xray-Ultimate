@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/spruce_planks" }
+        "": { "model": "minecraft:block/xray/spruce_planks" }
     }
 }

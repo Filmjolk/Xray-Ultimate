@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/chiseled_quartz_block" }
+        "": { "model": "minecraft:block/xray/chiseled_quartz_block" }
     }
 }

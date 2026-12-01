@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/light_blue_terracotta" }
+        "": { "model": "minecraft:block/xray/light_blue_terracotta" }
     }
 }

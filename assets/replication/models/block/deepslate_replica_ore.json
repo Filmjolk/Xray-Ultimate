@@ -9,6 +9,7 @@
   },
   "elements": [
     {
+      "light_emission": 15,
       "from": [ 0, 0, 0 ],
       "to": [ 16, 16, 16 ],
       "faces": {
@@ -33,6 +34,7 @@
       }
     },
     {
+      "light_emission": 15,
       "from": [ 0, 0, 0 ],
       "to": [ 16, 16, 16 ],
       "faces": {
@@ -57,6 +59,7 @@
       }
     },
     {
+      "light_emission": 15,
       "from": [ 0, 0, 0 ],
       "to": [ 16, 16, 16 ],
       "faces": {

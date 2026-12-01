@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/end_stone" }
+        "": { "model": "minecraft:block/xray/end_stone" }
     }
 }

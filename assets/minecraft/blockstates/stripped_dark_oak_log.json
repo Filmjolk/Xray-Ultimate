@@ -1,7 +1,7 @@
 {
     "variants": {
-        "axis=y":  { "model": "block/xray/stripped_dark_oak_log" },
-        "axis=z":   { "model": "block/xray/stripped_dark_oak_log", "x": 90 },
-        "axis=x":   { "model": "block/xray/stripped_dark_oak_log", "x": 90, "y": 90 }
+        "axis=y":  { "model": "minecraft:block/xray/stripped_dark_oak_log" },
+        "axis=z":   { "model": "minecraft:block/xray/stripped_dark_oak_log", "x": 90 },
+        "axis=x":   { "model": "minecraft:block/xray/stripped_dark_oak_log", "x": 90, "y": 90 }
     }
 }

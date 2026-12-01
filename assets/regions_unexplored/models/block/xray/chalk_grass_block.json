@@ -1,4 +1,4 @@
-{   "parent": "block/xray/grass_xray",
+{   "parent": "minecraft:block/xray/grass_xray",
     "textures": {
         "particle": "regions_unexplored:block/chalk",
         "bottom": "regions_unexplored:block/chalk",

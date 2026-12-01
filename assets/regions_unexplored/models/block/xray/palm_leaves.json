@@ -1,5 +1,5 @@
 {
-  "parent": "block/xray/leaves",
+  "parent": "minecraft:block/xray/leaves",
   "textures": {
     "north": "regions_unexplored:block/palm_leaves_side",
     "south": "regions_unexplored:block/palm_leaves_side",

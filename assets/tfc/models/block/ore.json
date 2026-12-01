@@ -1,5 +1,4 @@
-{"credit":"Made with Blockbench",
-"parent":"block/solid_all",
+{"parent":"minecraft:block/solid_all",
 "textures":{"particle":"#all"},
 "elements":[{"from":[0,0,0],"to":[16,16,16],
 "faces":{

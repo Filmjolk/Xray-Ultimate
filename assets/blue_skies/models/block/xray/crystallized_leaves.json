@@ -3,5 +3,5 @@
     "textures": {
         "all": "blue_skies:block/leaves/crystallized_leaves"
     },
-	"render_type": "translucent"
+	"render_type": "minecraft:translucent"
 }

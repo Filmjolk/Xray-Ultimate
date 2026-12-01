@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/cobblestone" }
+        "": { "model": "minecraft:block/xray/cobblestone" }
     }
 }

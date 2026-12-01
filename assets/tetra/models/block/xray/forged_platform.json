@@ -1,5 +1,5 @@
 {
-    "parent": "block/xray/cube",
+    "parent": "minecraft:block/xray/cube",
     "textures": {
         "particle": "tetra:block/forged_platform",
         "down": "tetra:block/forged_platform_bottom",

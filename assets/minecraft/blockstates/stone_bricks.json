@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/stone_bricks" }
+        "": { "model": "minecraft:block/xray/stone_bricks" }
     }
 }

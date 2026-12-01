@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/packed_ice" }
+        "": { "model": "minecraft:block/xray/packed_ice" }
     }
 }

@@ -64,6 +64,7 @@
           "texture": "#cloud"
         }
       },
+      "light_emission": 15,
       "from": [
         0,
         0,
@@ -112,6 +113,7 @@
           "texture": "#tex"
         }
       },
+      "light_emission": 15,
       "from": [
         0,
         0,

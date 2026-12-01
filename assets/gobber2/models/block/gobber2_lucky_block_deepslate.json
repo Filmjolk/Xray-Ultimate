@@ -1,5 +1,5 @@
 {
-   "parent": "block/solid_all",
+   "parent": "minecraft:block/solid_all",
    "textures": {
        "all": "gobber2:block/gobber2_lucky_block_deepslate"
    }

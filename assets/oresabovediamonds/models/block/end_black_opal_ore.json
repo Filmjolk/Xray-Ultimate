@@ -1,5 +1,5 @@
 {
-    "parent": "block/solid_all",
+    "parent": "minecraft:block/solid_all",
     "textures": {
         "all": "oresabovediamonds:block/end_black_opal_ore"
     }

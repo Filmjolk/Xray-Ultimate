@@ -1,5 +1,5 @@
 {
-  "parent": "block/solid",
+  "parent": "minecraft:block/solid",
   "textures": {
     "down": "undead_revamp2:block/bostroxstone",
     "up": "undead_revamp2:block/bostroxstone",

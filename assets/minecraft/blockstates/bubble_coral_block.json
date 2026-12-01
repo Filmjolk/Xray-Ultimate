@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/bubble_coral_block" }
+        "": { "model": "minecraft:block/xray/bubble_coral_block" }
     }
 }

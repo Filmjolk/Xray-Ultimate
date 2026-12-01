@@ -1,5 +1,5 @@
 {
-  "parent": "block/solid",
+  "parent": "minecraft:block/solid",
   "textures": {
     "down": "unearthed_journey:block/chert_diamond_ore",
     "up": "unearthed_journey:block/chert_diamond_ore",
@@ -9,5 +9,5 @@
     "west": "unearthed_journey:block/chert_diamond_ore",
     "particle": "unearthed_journey:block/chert_diamond_ore"
   },
-  "render_type": "solid"
+  "render_type": "minecraft:solid"
 }

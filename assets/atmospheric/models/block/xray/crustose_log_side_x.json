@@ -1,6 +1,5 @@
 {
-	"credit": "Made with Blockbench",
-	"parent": "block/xray/cube",
+	"parent": "minecraft:block/xray/cube",
 	"textures": {
 		"0": "atmospheric:block/crustose_log_top",
 		"1": "atmospheric:block/crustose_log_top_x",

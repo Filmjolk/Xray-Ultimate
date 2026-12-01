@@ -1,7 +1,7 @@
 {
     "variants": {
-        "type=bottom": { "model": "block/xray/andesite_slab" },
-        "type=top": { "model": "block/xray/andesite_slab_top" },
-        "type=double": { "model": "block/xray/andesite" }
+        "type=bottom": { "model": "minecraft:block/xray/andesite_slab" },
+        "type=top": { "model": "minecraft:block/xray/andesite_slab_top" },
+        "type=double": { "model": "minecraft:block/xray/andesite" }
     }
 }

@@ -1,5 +1,5 @@
 {
-  "parent": "block/solid",
+  "parent": "minecraft:block/solid",
   "textures": {
     "down": "minecraft:block/deepslate_diamond_ore",
     "up": "minecraft:block/deepslate_diamond_ore",

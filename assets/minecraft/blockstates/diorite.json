@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/diorite" }
+        "": { "model": "minecraft:block/xray/diorite" }
     }
 }

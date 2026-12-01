@@ -1,5 +1,5 @@
 {
-  "parent": "block/xray/cube_all",
+  "parent": "minecraft:block/xray/cube_all",
   "textures": {
     "all": "regions_unexplored:block/glistering_nylium",
     "particle": "regions_unexplored:block/glistering_nylium"

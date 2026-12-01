@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/smooth_quartz" }
+        "": { "model": "minecraft:block/xray/smooth_quartz" }
     }
 }

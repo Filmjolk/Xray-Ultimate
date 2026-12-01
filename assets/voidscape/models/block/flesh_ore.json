@@ -1,8 +1,8 @@
 {
   "parent": "voidscape:block/overlay/full_fullbright_overlay",
-  "render_type": "cutout_mipped",
+  "render_type": "minecraft:cutout_mipped",
   "textures": {
-	"base": "block/netherrack",
+	"base": "minecraft:block/netherrack",
 	"overlay": "voidscape:block/flesh_ore",
     "particle": "#base"
   }

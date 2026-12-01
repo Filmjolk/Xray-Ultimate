@@ -1,7 +1,7 @@
 {
-    "parent": "block/xray/leaves",
+    "parent": "minecraft:block/xray/leaves",
     "textures": {
-        "all": "block/mangrove_roots_top",
+        "all": "minecraft:block/mangrove_roots_top",
         "particle": "#all"
    
         }

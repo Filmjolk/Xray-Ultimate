@@ -1,7 +1,7 @@
 {
     "variants": {
-        "type=bottom": { "model": "block/xray/warped_slab" },
-        "type=top": { "model": "block/xray/warped_slab_top" },
-        "type=double": { "model": "block/xray/warped_planks" }
+        "type=bottom": { "model": "minecraft:block/xray/warped_slab" },
+        "type=top": { "model": "minecraft:block/xray/warped_slab_top" },
+        "type=double": { "model": "minecraft:block/xray/warped_planks" }
     }
 }

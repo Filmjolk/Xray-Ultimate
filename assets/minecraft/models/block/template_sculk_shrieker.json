@@ -1,12 +1,12 @@
 {
 	"ambientocclusion": false,
-    "parent": "block/block",
+    "parent": "minecraft:block/block",
     "textures": {
-        "bottom": "block/sculk_shrieker_bottom",
-        "side": "block/sculk_shrieker_side",
-        "top": "block/sculk_shrieker_top",
-        "inner_top": "block/sculk_shrieker_inner_top",
-        "particle": "block/sculk_shrieker_bottom"
+        "bottom": "minecraft:block/sculk_shrieker_bottom",
+        "side": "minecraft:block/sculk_shrieker_side",
+        "top": "minecraft:block/sculk_shrieker_top",
+        "inner_top": "minecraft:block/sculk_shrieker_inner_top",
+        "particle": "minecraft:block/sculk_shrieker_bottom"
     },
     "elements": [
         {

@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/snow_block" }
+        "": { "model": "minecraft:block/xray/snow_block" }
     }
 }

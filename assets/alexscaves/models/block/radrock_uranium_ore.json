@@ -1,6 +1,6 @@
 {
   "parent": "alexscaves:block/partially_fullbright_xray",
-  "render_type": "cutout",
+  "render_type": "minecraft:cutout",
   "textures": {
     "particle": "alexscaves:block/radrock_uranium_ore",
     "base": "alexscaves:block/radrock_uranium_ore",

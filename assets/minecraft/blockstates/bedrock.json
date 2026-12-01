@@ -1,10 +1,10 @@
 {
     "variants": {
         "": [
-            { "model": "block/xray/bedrock" },
-            { "model": "block/xray/bedrock_mirrored" },
-            { "model": "block/xray/bedrock", "y": 180 },
-            { "model": "block/xray/bedrock_mirrored", "y": 180 }
+            { "model": "minecraft:block/xray/bedrock" },
+            { "model": "minecraft:block/xray/bedrock_mirrored" },
+            { "model": "minecraft:block/xray/bedrock", "y": 180 },
+            { "model": "minecraft:block/xray/bedrock_mirrored", "y": 180 }
         ]
     }
 }

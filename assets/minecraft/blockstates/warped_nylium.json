@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/warped_nylium" }
+        "": { "model": "minecraft:block/xray/warped_nylium" }
     }
 }

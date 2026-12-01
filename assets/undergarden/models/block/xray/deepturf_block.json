@@ -1,5 +1,5 @@
 {
-    "parent": "block/block",
+    "parent": "minecraft:block/block",
     "textures": {
         "particle": "undergarden:block/deepsoil",
         "bottom": "undergarden:block/deepsoil",

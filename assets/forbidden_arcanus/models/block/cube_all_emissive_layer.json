@@ -1,10 +1,10 @@
 {
-    "parent": "block/cube",
+    "parent": "minecraft:block/cube",
     "textures": {
         "particle": "#all"
     },
     "elements": [
-        {   "from": [ 0, 0, 0 ],
+        {   "light_emission": 15, "from": [ 0, 0, 0 ],
             "to": [ 16, 16, 16 ],
             "faces": {
                 "down":  { "texture": "#all" },
@@ -15,7 +15,7 @@
                 "east":  { "texture": "#all" }
             }
         },
-        {   "from": [ 0, 0, 0 ],
+        {   "light_emission": 15, "from": [ 0, 0, 0 ],
             "to": [ 16, 16, 16 ],
             "faces": {
                 "down":  { "texture": "#layer" },

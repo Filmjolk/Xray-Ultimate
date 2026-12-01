@@ -1,4 +1,4 @@
-{"parent":"block/block",
+{"parent":"minecraft:block/block",
 "ambientocclusion": false,
 "textures":{"overlay":"tfc:block/grass_top","particle":"tfc:block/grass_top"},
 "elements":[

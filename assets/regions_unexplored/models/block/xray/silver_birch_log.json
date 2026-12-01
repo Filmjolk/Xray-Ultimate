@@ -1,5 +1,5 @@
 {
-  "parent": "block/xray/cube",
+  "parent": "minecraft:block/xray/cube",
   "textures": {
     "down": "minecraft:block/birch_log_top",
     "up": "minecraft:block/birch_log_top",

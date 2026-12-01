@@ -1,5 +1,5 @@
 {
-    "parent": "block/xray/template_farmland",
+    "parent": "minecraft:block/xray/template_farmland",
     "textures": {
         "particle": "undergarden:block/deepsoil",
         "dirt": "undergarden:block/deepsoil",

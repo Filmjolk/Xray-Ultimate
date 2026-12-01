@@ -1,5 +1,5 @@
 {
-    "parent": "block/solid",
+    "parent": "minecraft:block/solid",
     "textures": {
         "particle": "minecraft:block/bedrock",
         "down": "minecraft:block/bedrock",

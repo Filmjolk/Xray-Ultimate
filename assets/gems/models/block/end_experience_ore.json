@@ -28,6 +28,7 @@
           "texture": "#all"
         }
       },
+      "light_emission": 15,
       "from": [
         0,
         0,
@@ -90,6 +91,7 @@
           "texture": "#overlay"
         }
       },
+      "light_emission": 15,
       "from": [
         0,
         0,

@@ -1,7 +1,7 @@
-{   "parent": "block/xray/template_path",
+{   "parent": "minecraft:block/xray/template_path",
   "textures": {
     "particle": "biomeswevegone:block/lush_dirt",
-    "top": "block/dirt_path_top",
+    "top": "minecraft:block/dirt_path_top",
     "side": "biomeswevegone:block/lush_dirt_path_side",
     "bottom": "biomeswevegone:block/lush_dirt"
   }

@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/yellow_wool" }
+        "": { "model": "minecraft:block/xray/yellow_wool" }
     }
 }

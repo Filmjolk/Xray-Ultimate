@@ -1,12 +1,11 @@
 {
-	"parent": "block/thin_block",
+	"parent": "minecraft:block/thin_block",
 	"textures": {
 		"particle": "supplementaries:block/ash",
 		"texture": "supplementaries:block/ash"
 	},
 	"elements": [ 	 
 		{
-			"__comment": "Element",
 			"from": [ 0, 0, 0 ],
 			"to": [ 0.5, 10, 0.5 ],
 			"faces": {
@@ -16,7 +15,6 @@
 			}
 		},
 		{
-			"__comment": "Element",
 			"from": [ 0, 0, 15.5 ],
 			"to": [ 0.5, 10, 16 ],
 			"faces": {
@@ -26,7 +24,6 @@
 			}
 		},
 		{
-			"__comment": "Element",
 			"from": [ 15.5, 0, 0 ],
 			"to": [ 16, 10, 0.5 ],
 			"faces": {
@@ -36,7 +33,6 @@
 			}
 		},
 		{
-			"__comment": "Element",
 			"from": [ 15.5, 0, 15.5 ],
 			"to": [ 16, 10, 16 ],
 			"faces": {
@@ -46,7 +42,6 @@
 			}
 		},
 		{
-			"__comment": "Element",
 			"from": [ 0, 9.5, 0.5 ],
 			"to": [ 0.5, 10, 15.5 ],
 			"faces": {
@@ -55,7 +50,6 @@
 			}
 		},
 		{
-			"__comment": "Element",
 			"from": [ 15.5, 9.5, 0.5 ],
 			"to": [ 16, 10, 15.5 ],
 			"faces": {
@@ -64,7 +58,6 @@
 			}
 		},
 		{
-			"__comment": "Element",
 			"from": [ 0.5, 9.5, 0 ],
 			"to": [ 15.5, 10, 0.5 ],
 			"faces": {
@@ -73,7 +66,6 @@
 			}
 		},
 		{
-			"__comment": "Element",
 			"from": [ 0.5, 9.5, 15.5 ],
 			"to": [ 15.5, 10, 16 ],
 			"faces": {

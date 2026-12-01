@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/pumpkin" }
+        "": { "model": "minecraft:block/xray/pumpkin" }
     }
 }

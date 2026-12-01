@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/pink_concrete" }
+        "": { "model": "minecraft:block/xray/pink_concrete" }
     }
 }

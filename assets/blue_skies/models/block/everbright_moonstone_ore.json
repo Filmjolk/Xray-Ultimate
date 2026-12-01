@@ -1,23 +1,37 @@
 {
-	"parent": "block/block",
-	"loader": "forge:composite",
-	"children": {
-		"base": {
-			"parent": "block/solid_all",
-			"textures": {
-				"all": "blue_skies:block/ores/everbright_moonstone_ore"
-			},
-			"render_type": "solid"
-		},
-		"emissive": {
-			"parent": "block/solid_all",
-			"textures": {
-				"all": "blue_skies:block/ores/moonstone_ore_glow"
-			},
-			"render_type": "cutout"
-		}
-	},
-	"textures": {
-		"particle": "blue_skies:block/ores/everbright_moonstone_ore"
-	}
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "blue_skies:block/ores/everbright_moonstone_ore",
+    "all": "blue_skies:block/ores/everbright_moonstone_ore",
+    "overlay": "blue_skies:block/ores/moonstone_ore_glow"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "light_emission": 15,
+      "faces": {
+        "down": { "texture": "#all" },
+        "up": { "texture": "#all" },
+        "north": { "texture": "#all" },
+        "south": { "texture": "#all" },
+        "west": { "texture": "#all" },
+        "east": { "texture": "#all" }
+      }
+    },
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "light_emission": 15,
+      "faces": {
+        "down": { "texture": "#overlay" },
+        "up": { "texture": "#overlay" },
+        "north": { "texture": "#overlay" },
+        "south": { "texture": "#overlay" },
+        "west": { "texture": "#overlay" },
+        "east": { "texture": "#overlay" }
+      }
+    }
+  ]
 }

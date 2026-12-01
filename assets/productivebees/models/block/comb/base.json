@@ -1,5 +1,5 @@
 {
-    "parent": "block/block",
+    "parent": "minecraft:block/block",
     "textures": {
         "all": "productivebees:block/comb/base",
         "particle": "productivebees:block/comb/base"

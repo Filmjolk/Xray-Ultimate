@@ -1,5 +1,5 @@
 {
-    "parent": "block/xray/cube_north_west_mirrored",
+    "parent": "minecraft:block/xray/cube_north_west_mirrored",
     "textures": {
         "particle": "#all",
         "down": "#all",

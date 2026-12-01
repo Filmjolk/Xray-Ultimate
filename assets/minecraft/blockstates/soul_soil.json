@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/soul_soil" }
+        "": { "model": "minecraft:block/xray/soul_soil" }
     }
 }

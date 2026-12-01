@@ -1,5 +1,5 @@
 {
-  "parent": "block/xray/cube",
+  "parent": "minecraft:block/xray/cube",
   "textures": {
     "down": "minecraft:block/netherrack",
     "up": "regions_unexplored:block/mycotoxic_moss",

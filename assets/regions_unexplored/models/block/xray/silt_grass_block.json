@@ -1,4 +1,4 @@
-{   "parent": "block/block",
+{   "parent": "minecraft:block/block",
     "textures": {
         "particle": "regions_unexplored:block/silt_dirt",
         "bottom": "regions_unexplored:block/silt_dirt",

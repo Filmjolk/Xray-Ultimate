@@ -1,12 +1,12 @@
 {
 	"ambientocclusion": false,
-    "parent": "block/block",
+    "parent": "minecraft:block/block",
     "textures": {
-        "bottom": "block/sculk_sensor_bottom",
-        "side": "block/sculk_sensor_side",
-        "tendrils": "block/sculk_sensor_tendril_inactive",
-        "top": "block/sculk_sensor_top",
-        "particle": "block/sculk_sensor_bottom"
+        "bottom": "minecraft:block/sculk_sensor_bottom",
+        "side": "minecraft:block/sculk_sensor_side",
+        "tendrils": "minecraft:block/sculk_sensor_tendril_inactive",
+        "top": "minecraft:block/sculk_sensor_top",
+        "particle": "minecraft:block/sculk_sensor_bottom"
     },
     "elements": [
         {

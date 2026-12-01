@@ -1,5 +1,5 @@
 {
-  "parent": "block/solid_all",
+  "parent": "minecraft:block/solid_all",
   "textures": {
     "all": "luckytntmod:block/gunpowder_ore",
     "particle": "luckytntmod:block/gunpowder_ore"

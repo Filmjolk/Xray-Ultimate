@@ -1,5 +1,5 @@
 {
-	"parent": "block/solid_bottom_top",
+	"parent": "minecraft:block/solid_bottom_top",
 	"elements": [
     {
       "from": [0, 0, 0],

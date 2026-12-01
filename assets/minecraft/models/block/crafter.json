@@ -1,12 +1,12 @@
 {
-  "parent": "block/block",
+  "parent": "minecraft:block/block",
   "textures": {
-    "bottom": "block/crafter_bottom",
-    "top": "block/crafter_top",
-    "north": "block/crafter_north",
-    "south": "block/crafter_south",
-    "west": "block/crafter_west",
-    "east": "block/crafter_east",
+    "bottom": "minecraft:block/crafter_bottom",
+    "top": "minecraft:block/crafter_top",
+    "north": "minecraft:block/crafter_north",
+    "south": "minecraft:block/crafter_south",
+    "west": "minecraft:block/crafter_west",
+    "east": "minecraft:block/crafter_east",
     "particle": "#north"
   },
   "elements": [

@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/acacia_planks" }
+        "": { "model": "minecraft:block/xray/acacia_planks" }
     }
 }

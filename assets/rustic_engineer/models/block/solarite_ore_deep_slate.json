@@ -1,5 +1,5 @@
 {
-  "parent": "block/solid",
+  "parent": "minecraft:block/solid",
   "textures": {
     "down": "rustic_engineer:block/solarium_ore_deepslate",
     "up": "rustic_engineer:block/solarium_ore_deepslate",
@@ -9,5 +9,5 @@
     "west": "rustic_engineer:block/solarium_ore_deepslate",
     "particle": "rustic_engineer:block/solarium_ore_deepslate"
   },
-  "render_type": "solid"
+  "render_type": "minecraft:solid"
 }

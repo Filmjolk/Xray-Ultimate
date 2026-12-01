@@ -1,5 +1,5 @@
 {
-  "parent": "block/xray/leaves",
+  "parent": "minecraft:block/xray/leaves",
   "textures": {
     "all": "regions_unexplored:block/cobalt_webbing",
     "particle": "regions_unexplored:block/cobalt_webbing"

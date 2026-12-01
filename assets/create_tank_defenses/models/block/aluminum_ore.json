@@ -1,5 +1,5 @@
 {
-  "parent": "block/solid",
+  "parent": "minecraft:block/solid",
   "textures": {
     "down": "create_tank_defenses:block/aluminum_ore",
     "up": "create_tank_defenses:block/aluminum_ore",
@@ -9,5 +9,5 @@
     "west": "create_tank_defenses:block/aluminum_ore",
     "particle": "create_tank_defenses:block/aluminum_ore"
   },
-  "render_type": "solid"
+  "render_type": "minecraft:solid"
 }

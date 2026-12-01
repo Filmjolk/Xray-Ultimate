@@ -1,5 +1,5 @@
 {
-  "parent": "block/solid_all",
+  "parent": "minecraft:block/solid_all",
   "textures": {
     "all": "darkerdepths:block/aridrock_lapis_ore"
   }

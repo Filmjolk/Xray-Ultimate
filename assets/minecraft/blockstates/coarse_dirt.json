@@ -1,5 +1,5 @@
 {
     "variants": {
-        "": { "model": "block/xray/coarse_dirt" }
+        "": { "model": "minecraft:block/xray/coarse_dirt" }
     }
 }

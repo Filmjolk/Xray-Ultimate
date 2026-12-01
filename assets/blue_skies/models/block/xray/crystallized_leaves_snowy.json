@@ -4,5 +4,5 @@
         "all": "blue_skies:block/leaves/crystallized_leaves",
 		"snowy": "blue_skies:block/leaves/crystallized_leaves_snowy"
 	},
-	"render_type": "translucent"
+	"render_type": "minecraft:translucent"
 }

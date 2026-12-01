@@ -1,4 +1,4 @@
-{   "parent": "block/xray/template_path",
+{   "parent": "minecraft:block/xray/template_path",
     "textures": {
         "particle": "regions_unexplored:block/silt_dirt",
         "top": "minecraft:block/dirt_path_top",
