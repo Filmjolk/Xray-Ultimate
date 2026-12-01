@@ -1,8 +1,7 @@
 {
-    "variants": {
-		"": [
-            { "model": "biomesoplenty:block/xray/magic_leaves" },
-			{ "model": "biomesoplenty:block/xray/magic_leaves_alt" }
-        ]
+  "variants": {
+    "": {
+      "model": "biomesoplenty:block/xray/magic_leaves"
     }
+  }
 }

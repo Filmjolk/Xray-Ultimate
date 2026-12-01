@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/solid_all",
   "textures": {
-    "all": "ad_astra:block/moon_ore_iron"
+    "all": "ad_astra:block/moon_iron_ore"
   }
 }
