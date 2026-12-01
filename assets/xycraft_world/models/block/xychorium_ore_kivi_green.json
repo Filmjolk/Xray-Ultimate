@@ -76,7 +76,7 @@
         "color": "ff00ff00",
         "sky_light": 15
       },
-      "shade": false,
+      "shade": false, "shade_direction_override": "up",
       "to": [
         16,
         16,

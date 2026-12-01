@@ -87,7 +87,7 @@
         "sky_light": 15,
         "ambient_occlusion": false
       },
-      "shade": false
+      "shade": false, "shade_direction_override": "up"
     }
   ]
 }

@@ -7,7 +7,7 @@
         {   "from": [ 0.8, 0, 8 ],
             "to": [ 15.2, 16, 8 ],
             "rotation": { "origin": [ 8, 8, 8 ], "axis": "y", "angle": 45, "rescale": true },
-            "shade": false,
+            "shade": false, "shade_direction_override": "up",
             "light_emission": 15,
             "neoforge_data": {
 				"block_light": 15,
@@ -20,7 +20,7 @@
         {   "from": [ 8, 0, 0.8 ],
             "to": [ 8, 16, 15.2 ],
             "rotation": { "origin": [ 8, 8, 8 ], "axis": "y", "angle": 45, "rescale": true },
-            "shade": false,
+            "shade": false, "shade_direction_override": "up",
             "light_emission": 15,
             "neoforge_data": {
 				"block_light": 15,
