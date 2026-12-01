@@ -6,6 +6,9 @@
             "to": [ 16, 16, 16 ],
 			"shade": true,
 			"light_emission": 15,
+            "forge_data": {
+				"block_light": 15,
+				"sky_light": 15 },
             "neoforge_data": {
 				"block_light": 15,
 				"sky_light": 15 },

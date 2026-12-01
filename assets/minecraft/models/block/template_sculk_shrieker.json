@@ -14,6 +14,9 @@
             "from": [0, 0, 0],
             "to": [16, 8, 16],
             "light_emission": 15,
+            "forge_data": {
+				"block_light": 15,
+				"sky_light": 15 },
             "neoforge_data": {
 				"block_light": 15,
 				"sky_light": 15 },
@@ -31,6 +34,9 @@
             "from": [1, 8, 1],
             "to": [15, 15, 15],
             "light_emission": 15,
+            "forge_data": {
+				"block_light": 15,
+				"sky_light": 15 },
             "neoforge_data": {
 				"block_light": 15,
 				"sky_light": 15 },
@@ -47,6 +53,9 @@
             "from": [1, 14.98, 1],
             "to": [15, 14.98, 15],
             "light_emission": 15,
+            "forge_data": {
+				"block_light": 15,
+				"sky_light": 15 },
             "neoforge_data": {
 				"block_light": 15,
 				"sky_light": 15 },
@@ -59,6 +68,9 @@
             "from": [1, 8, 14.98],
             "to": [15, 15, 14.98],
             "light_emission": 15,
+            "forge_data": {
+				"block_light": 15,
+				"sky_light": 15 },
             "neoforge_data": {
 				"block_light": 15,
 				"sky_light": 15 },
@@ -71,6 +83,9 @@
             "from": [1, 8, 1.02],
             "to": [15, 15, 1.02],
             "light_emission": 15,
+            "forge_data": {
+				"block_light": 15,
+				"sky_light": 15 },
             "neoforge_data": {
 				"block_light": 15,
 				"sky_light": 15 },
@@ -83,6 +98,9 @@
             "from": [14.98, 8, 1],
             "to": [14.98, 15, 15],
             "light_emission": 15,
+            "forge_data": {
+				"block_light": 15,
+				"sky_light": 15 },
             "neoforge_data": {
 				"block_light": 15,
 				"sky_light": 15 },
@@ -95,6 +113,9 @@
             "from": [1.02, 8, 1],
             "to": [1.02, 15, 15],
             "light_emission": 15,
+            "forge_data": {
+				"block_light": 15,
+				"sky_light": 15 },
             "neoforge_data": {
 				"block_light": 15,
 				"sky_light": 15 },
