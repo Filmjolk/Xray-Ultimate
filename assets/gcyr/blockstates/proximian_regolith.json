@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "gcyr:block/xray/proximian_regolith"
+      },
+      {
+        "model": "gcyr:block/xray/proximian_regolith_mirrored"
+      },
+      {
+        "model": "gcyr:block/xray/proximian_regolith",
+        "y": 180
+      },
+      {
+        "model": "gcyr:block/xray/proximian_regolith_mirrored",
+        "y": 180
+      }
+    ]
+  }
+}
