@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "minecraft:block/xray/calcite_slab"
+    },
+    "type=double": {
+      "model": "minecraft:block/xray/calcite"
+    },
+    "type=top": {
+      "model": "minecraft:block/xray/calcite_slab_top"
+    }
+  }
+}

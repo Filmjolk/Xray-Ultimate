@@ -1,7 +1,7 @@
 {
   "pack": {
     "pack_format": 16,
-    "description": "X-ray pack v5.4.4, Minecraft 26.0+ Only",
+    "description": "X-ray pack v5.4.5, Minecraft 26.2+ Only",
     "supported_formats": {
       "min_inclusive": 16,
       "max_inclusive": 999
