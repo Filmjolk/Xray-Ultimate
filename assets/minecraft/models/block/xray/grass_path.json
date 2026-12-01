@@ -1,8 +1,0 @@
-{   "parent": "minecraft:block/xray/template_path",
-    "textures": {
-        "particle": "minecraft:block/dirt",
-        "top": "minecraft:block/grass_path_top",
-        "side": "minecraft:block/grass_path_side",
-        "bottom": "minecraft:block/dirt"
-    }
-}
