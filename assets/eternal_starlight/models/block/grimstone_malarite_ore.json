@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/solid_all",
-  "textures": {
-    "all": "eternal_starlight:block/grimstone_malarite_ore"
-  }
-}

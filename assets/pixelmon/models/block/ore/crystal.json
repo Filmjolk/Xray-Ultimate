@@ -1,7 +1,0 @@
-{
-  "parent": "block/solid_all",
-  "textures": {
-    "particle": "pixelmon:block/ore/crystal",
-    "all": "pixelmon:block/ore/crystal"
-  }
-}
