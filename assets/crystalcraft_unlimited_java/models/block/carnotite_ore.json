@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/solid",
+  "textures": {
+    "down": "crystalcraft_unlimited_java:block/carnotite_ore",
+    "east": "crystalcraft_unlimited_java:block/carnotiteoreside",
+    "north": "crystalcraft_unlimited_java:block/carnotiteoreside",
+    "particle": "crystalcraft_unlimited_java:block/carnotite_ore",
+    "south": "crystalcraft_unlimited_java:block/carnotiteoreside",
+    "up": "crystalcraft_unlimited_java:block/carnotite_ore",
+    "west": "crystalcraft_unlimited_java:block/carnotiteoreside"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/solid_all",
+  "textures": {
+    "all": "crystalcraft_unlimited_java:block/raw_cobalt_block"
+  }
+}

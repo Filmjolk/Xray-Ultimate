@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/solid_all",
+  "textures": {
+    "all": "create_tank_defenses:block/raw_aluminum_block"
+  }
+}

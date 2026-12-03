@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/solid",
+  "textures": {
+    "down": "enderitemod:block/cracked_enderite_ore_top",
+    "east": "enderitemod:block/cracked_enderite_ore_side",
+    "north": "enderitemod:block/cracked_enderite_ore_side",
+    "particle": "enderitemod:block/cracked_enderite_ore_side",
+    "south": "enderitemod:block/cracked_enderite_ore_side",
+    "up": "enderitemod:block/cracked_enderite_ore_top",
+    "west": "enderitemod:block/cracked_enderite_ore_side"
+  }
+}

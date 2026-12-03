@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/solid",
+  "textures": {
+    "down": "eternal_starlight:block/raw_amaramber_block",
+    "east": "eternal_starlight:block/raw_amaramber_block_side",
+    "north": "eternal_starlight:block/raw_amaramber_block_side",
+    "particle": "eternal_starlight:block/raw_amaramber_block_side",
+    "south": "eternal_starlight:block/raw_amaramber_block_side",
+    "up": "eternal_starlight:block/raw_amaramber_block_top",
+    "west": "eternal_starlight:block/raw_amaramber_block_side"
+  }
+}

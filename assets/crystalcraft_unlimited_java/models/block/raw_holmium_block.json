@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/solid",
+  "textures": {
+    "down": "crystalcraft_unlimited_java:block/rawholmiumblockretexture",
+    "east": "crystalcraft_unlimited_java:block/rawholmiumblockwest",
+    "north": "crystalcraft_unlimited_java:block/rawblock_2",
+    "particle": "crystalcraft_unlimited_java:block/rawholmiumblockretexture",
+    "south": "crystalcraft_unlimited_java:block/rawholmiumblockretexture",
+    "up": "crystalcraft_unlimited_java:block/rawholmiumblockretexture",
+    "west": "crystalcraft_unlimited_java:block/rawholmiumblockeast"
+  }
+}

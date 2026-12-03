@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/solid",
+  "textures": {
+    "down": "crystalcraft_unlimited_java:block/ilmenite_ore",
+    "east": "crystalcraft_unlimited_java:block/ilmeniteoreside",
+    "north": "crystalcraft_unlimited_java:block/ilmeniteoreside",
+    "particle": "crystalcraft_unlimited_java:block/ilmenite_ore",
+    "south": "crystalcraft_unlimited_java:block/ilmeniteoreside",
+    "up": "crystalcraft_unlimited_java:block/ilmenite_ore",
+    "west": "crystalcraft_unlimited_java:block/ilmeniteoreside"
+  }
+}

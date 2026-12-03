@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/solid_all",
+  "textures": {
+    "all": "blue_skies:block/misc/raw_charoite_block"
+  }
+}

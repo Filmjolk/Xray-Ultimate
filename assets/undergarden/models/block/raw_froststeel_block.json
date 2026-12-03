@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/solid_all",
+  "textures": {
+    "all": "undergarden:block/raw_froststeel_block"
+  }
+}

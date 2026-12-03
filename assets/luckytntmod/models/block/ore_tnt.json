@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/solid",
+  "textures": {
+    "down": "luckytntmod:block/ore_tnt_bottom",
+    "east": "luckytntmod:block/ore_tnt_side",
+    "north": "luckytntmod:block/ore_tnt_side",
+    "particle": "luckytntmod:block/ore_tnt_side",
+    "south": "luckytntmod:block/ore_tnt_side",
+    "up": "luckytntmod:block/ore_tnt_top",
+    "west": "luckytntmod:block/ore_tnt_side"
+  }
+}

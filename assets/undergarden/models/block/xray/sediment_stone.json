@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "undergarden:block/sediment_stone_top",
+    "east": "undergarden:block/sediment_stone",
+    "north": "undergarden:block/sediment_stone",
+    "particle": "undergarden:block/sediment_stone",
+    "south": "undergarden:block/sediment_stone",
+    "up": "undergarden:block/sediment_stone_top",
+    "west": "undergarden:block/sediment_stone"
+  }
+}

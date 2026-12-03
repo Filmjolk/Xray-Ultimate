@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/solid",
+  "textures": {
+    "down": "crystalcraft_unlimited_java:block/rawbismuthblocktexture",
+    "east": "crystalcraft_unlimited_java:block/rawbismuthblockside",
+    "north": "crystalcraft_unlimited_java:block/rawbismuthblockside2",
+    "particle": "crystalcraft_unlimited_java:block/rawbismuthblocktexture",
+    "south": "crystalcraft_unlimited_java:block/rawbismuthblockside2",
+    "up": "crystalcraft_unlimited_java:block/rawbismuthblocktop",
+    "west": "crystalcraft_unlimited_java:block/rawbismuthblockside"
+  }
+}
