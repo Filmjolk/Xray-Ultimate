@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "darkerdepths:block/darkslate_heat_level_3_top",
+    "east": "darkerdepths:block/darkslate_heat_level_3",
+    "north": "darkerdepths:block/darkslate_heat_level_3",
+    "particle": "darkerdepths:block/darkslate_heat_level_3",
+    "south": "darkerdepths:block/darkslate_heat_level_3",
+    "up": "darkerdepths:block/darkslate_heat_level_3_top",
+    "west": "darkerdepths:block/darkslate_heat_level_3"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "eternal_starlight:block/twilight_sandstone_bottom",
+    "east": "eternal_starlight:block/twilight_sandstone",
+    "north": "eternal_starlight:block/twilight_sandstone",
+    "particle": "eternal_starlight:block/twilight_sandstone",
+    "south": "eternal_starlight:block/twilight_sandstone",
+    "up": "eternal_starlight:block/twilight_sandstone_top",
+    "west": "eternal_starlight:block/twilight_sandstone"
+  }
+}

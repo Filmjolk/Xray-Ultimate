@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/xray/grass_xray",
+  "textures": {
+    "bottom": "tconstruct:block/slime/dirt/ichor",
+    "overlay": "tconstruct:block/slime/dirt/nylium_overlay",
+    "particle": "tconstruct:block/slime/dirt/ichor",
+    "side": "tconstruct:block/slime/dirt/ichor",
+    "top": "tconstruct:block/slime/dirt/nylium_top"
+  }
+}

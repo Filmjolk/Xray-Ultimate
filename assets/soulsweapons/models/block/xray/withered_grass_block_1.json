@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "soulsweapons:block/withered_dirt_1",
+    "east": "soulsweapons:block/withered_grass_block_side_1",
+    "north": "soulsweapons:block/withered_grass_block_side_1",
+    "particle": "soulsweapons:block/withered_grass_block_side_1",
+    "south": "soulsweapons:block/withered_grass_block_side_1",
+    "up": "soulsweapons:block/withered_grass_block_1",
+    "west": "soulsweapons:block/withered_grass_block_side_1"
+  }
+}

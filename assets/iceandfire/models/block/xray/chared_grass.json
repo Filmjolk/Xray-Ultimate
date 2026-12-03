@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "iceandfire:block/chared_dirt",
+    "east": "iceandfire:block/chared_grass_side",
+    "north": "iceandfire:block/chared_grass_side",
+    "particle": "iceandfire:block/chared_grass_side",
+    "south": "iceandfire:block/chared_grass_side",
+    "up": "iceandfire:block/chared_grass_top",
+    "west": "iceandfire:block/chared_grass_side"
+  }
+}

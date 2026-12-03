@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "minecraft:block/soul_sand",
+    "east": "betternether:block/veined_sand_side",
+    "north": "betternether:block/veined_sand_side",
+    "particle": "betternether:block/veined_sand_side",
+    "south": "betternether:block/veined_sand_side",
+    "up": "betternether:block/veined_sand_top",
+    "west": "betternether:block/veined_sand_side"
+  }
+}

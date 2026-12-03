@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "alexscaves:block/flood_basalt_top",
+    "east": "alexscaves:block/flood_basalt",
+    "north": "alexscaves:block/flood_basalt",
+    "particle": "alexscaves:block/flood_basalt",
+    "south": "alexscaves:block/flood_basalt",
+    "up": "alexscaves:block/flood_basalt_top",
+    "west": "alexscaves:block/flood_basalt"
+  }
+}

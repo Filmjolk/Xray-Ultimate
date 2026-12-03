@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/xray/grass_xray",
+  "textures": {
+    "bottom": "unearthed_journey:block/sodden_soil",
+    "overlay": "unearthed_journey:block/sodden_soil",
+    "particle": "unearthed_journey:block/sodden_soil",
+    "side": "unearthed_journey:block/sodden_soil",
+    "top": "unearthed_journey:block/sodden_soil"
+  }
+}

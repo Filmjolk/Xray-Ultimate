@@ -1,0 +1,38 @@
+{
+  "variants": {
+    "up=false": [
+      {
+        "model": "betternether:block/xray/soul_sandstone_bottom"
+      },
+      {
+        "model": "betternether:block/xray/soul_sandstone_bottom",
+        "y": 90
+      },
+      {
+        "model": "betternether:block/xray/soul_sandstone_bottom",
+        "y": 180
+      },
+      {
+        "model": "betternether:block/xray/soul_sandstone_bottom",
+        "y": 270
+      }
+    ],
+    "up=true": [
+      {
+        "model": "betternether:block/xray/soul_sandstone"
+      },
+      {
+        "model": "betternether:block/xray/soul_sandstone",
+        "y": 90
+      },
+      {
+        "model": "betternether:block/xray/soul_sandstone",
+        "y": 180
+      },
+      {
+        "model": "betternether:block/xray/soul_sandstone",
+        "y": 270
+      }
+    ]
+  }
+}

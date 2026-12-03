@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "minecraft:block/deepslate",
+    "east": "regions_unexplored:block/deepslate_prismoss_side",
+    "north": "regions_unexplored:block/deepslate_prismoss_side",
+    "particle": "minecraft:block/deepslate",
+    "south": "regions_unexplored:block/deepslate_prismoss_side",
+    "up": "regions_unexplored:block/prismoss_overlay_top",
+    "west": "regions_unexplored:block/deepslate_prismoss_side"
+  }
+}

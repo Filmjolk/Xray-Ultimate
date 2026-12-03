@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "alexscaves:block/radrock_top",
+    "east": "alexscaves:block/radrock",
+    "north": "alexscaves:block/radrock",
+    "particle": "alexscaves:block/radrock",
+    "south": "alexscaves:block/radrock",
+    "up": "alexscaves:block/radrock_top",
+    "west": "alexscaves:block/radrock"
+  }
+}

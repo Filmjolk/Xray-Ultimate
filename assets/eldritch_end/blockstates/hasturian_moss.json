@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "eldritch_end:block/xray/hasturian_moss",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "eldritch_end:block/xray/hasturian_moss"
+    },
+    "facing=south": {
+      "model": "eldritch_end:block/xray/hasturian_moss",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "eldritch_end:block/xray/hasturian_moss",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "alexscaves:block/xray/radrock"
+      },
+      {
+        "model": "alexscaves:block/xray/radrock",
+        "y": 90
+      },
+      {
+        "model": "alexscaves:block/xray/radrock",
+        "y": 180
+      },
+      {
+        "model": "alexscaves:block/xray/radrock",
+        "y": 270
+      }
+    ]
+  }
+}

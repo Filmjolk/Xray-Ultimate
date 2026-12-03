@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "biomeswevegone:block/white_overgrown_dacite_bottom",
+    "east": "biomeswevegone:block/white_overgrown_dacite_snow_side",
+    "north": "biomeswevegone:block/white_overgrown_dacite_snow_side",
+    "particle": "biomeswevegone:block/white_overgrown_dacite_bottom",
+    "south": "biomeswevegone:block/white_overgrown_dacite_snow_side",
+    "up": "biomeswevegone:block/white_overgrown_dacite_top",
+    "west": "biomeswevegone:block/white_overgrown_dacite_snow_side"
+  }
+}

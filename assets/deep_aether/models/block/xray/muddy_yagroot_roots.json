@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "deep_aether:block/muddy_yagroot_roots_top",
+    "east": "deep_aether:block/muddy_yagroot_roots_side",
+    "north": "deep_aether:block/muddy_yagroot_roots_side",
+    "particle": "deep_aether:block/muddy_yagroot_roots_top",
+    "south": "deep_aether:block/muddy_yagroot_roots_side",
+    "up": "deep_aether:block/muddy_yagroot_roots_top",
+    "west": "deep_aether:block/muddy_yagroot_roots_side"
+  }
+}

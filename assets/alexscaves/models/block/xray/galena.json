@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "alexscaves:block/galena_top",
+    "east": "alexscaves:block/galena",
+    "north": "alexscaves:block/galena",
+    "particle": "alexscaves:block/galena",
+    "south": "alexscaves:block/galena",
+    "up": "alexscaves:block/galena_top",
+    "west": "alexscaves:block/galena"
+  }
+}

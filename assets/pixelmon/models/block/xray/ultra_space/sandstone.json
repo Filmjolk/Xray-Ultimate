@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "pixelmon:block/ultra_space/ultra_desert_sandstone_bottom",
+    "east": "pixelmon:block/ultra_space/ultra_desert_sandstone",
+    "north": "pixelmon:block/ultra_space/ultra_desert_sandstone",
+    "particle": "pixelmon:block/ultra_space/ultra_desert_sandstone",
+    "south": "pixelmon:block/ultra_space/ultra_desert_sandstone",
+    "up": "pixelmon:block/ultra_space/ultra_desert_sandstone_top",
+    "west": "pixelmon:block/ultra_space/ultra_desert_sandstone"
+  }
+}

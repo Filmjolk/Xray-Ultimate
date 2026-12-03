@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "minecraft:block/netherrack",
+    "east": "betternether:block/swampland_grass_side",
+    "north": "betternether:block/swampland_grass_side",
+    "particle": "betternether:block/swampland_grass_side",
+    "south": "betternether:block/swampland_grass_side",
+    "up": "betternether:block/swampland_grass",
+    "west": "betternether:block/swampland_grass_side"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/cube_all",
+  "textures": {
+    "all": "call_of_yucutan:block/cobbled_red_limestone"
+  }
+}

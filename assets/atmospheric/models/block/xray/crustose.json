@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "minecraft:block/dirt",
+    "east": "atmospheric:block/crustose_side",
+    "north": "atmospheric:block/crustose_side",
+    "particle": "atmospheric:block/crustose_side",
+    "south": "atmospheric:block/crustose_side",
+    "up": "atmospheric:block/crustose_top",
+    "west": "atmospheric:block/crustose_side"
+  }
+}

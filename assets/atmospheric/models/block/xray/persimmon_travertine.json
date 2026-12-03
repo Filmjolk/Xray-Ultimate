@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "atmospheric:block/persimmon_travertine_top",
+    "east": "atmospheric:block/persimmon_travertine_side",
+    "north": "atmospheric:block/persimmon_travertine_side",
+    "particle": "atmospheric:block/persimmon_travertine_side",
+    "south": "atmospheric:block/persimmon_travertine_side",
+    "up": "atmospheric:block/persimmon_travertine_top",
+    "west": "atmospheric:block/persimmon_travertine_side"
+  }
+}

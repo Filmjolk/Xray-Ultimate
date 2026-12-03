@@ -1,0 +1,38 @@
+{
+  "variants": {
+    "snowy=false": [
+      {
+        "model": "aether_redux:block/xray/avelium"
+      },
+      {
+        "model": "aether_redux:block/xray/avelium",
+        "y": 90
+      },
+      {
+        "model": "aether_redux:block/xray/avelium",
+        "y": 180
+      },
+      {
+        "model": "aether_redux:block/xray/avelium",
+        "y": 270
+      }
+    ],
+    "snowy=true": [
+      {
+        "model": "aether_redux:block/xray/avelium_snow"
+      },
+      {
+        "model": "aether_redux:block/xray/avelium_snow",
+        "y": 90
+      },
+      {
+        "model": "aether_redux:block/xray/avelium_snow",
+        "y": 180
+      },
+      {
+        "model": "aether_redux:block/xray/avelium_snow",
+        "y": 270
+      }
+    ]
+  }
+}

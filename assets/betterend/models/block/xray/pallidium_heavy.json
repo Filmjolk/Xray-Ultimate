@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "betterend:block/umbralith",
+    "east": "betterend:block/pallidium_heavy_side",
+    "north": "betterend:block/pallidium_heavy_side",
+    "particle": "betterend:block/pallidium_heavy_side",
+    "south": "betterend:block/pallidium_heavy_side",
+    "up": "betterend:block/pallidium_heavy_top",
+    "west": "betterend:block/pallidium_heavy_side"
+  }
+}

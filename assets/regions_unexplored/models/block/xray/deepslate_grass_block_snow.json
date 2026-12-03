@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "minecraft:block/deepslate",
+    "east": "regions_unexplored:block/deepslate_grass_block_snow",
+    "north": "regions_unexplored:block/deepslate_grass_block_snow",
+    "particle": "minecraft:block/deepslate",
+    "south": "regions_unexplored:block/deepslate_grass_block_snow",
+    "up": "regions_unexplored:block/ru_grass_block_top",
+    "west": "regions_unexplored:block/deepslate_grass_block_snow"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "biomesoplenty:block/thermal_calcite_5",
+    "east": "biomesoplenty:block/thermal_calcite_5",
+    "north": "biomesoplenty:block/thermal_calcite_5",
+    "particle": "biomesoplenty:block/thermal_calcite_5",
+    "south": "biomesoplenty:block/thermal_calcite_5",
+    "up": "biomesoplenty:block/thermal_calcite_vent_5",
+    "west": "biomesoplenty:block/thermal_calcite_5"
+  }
+}

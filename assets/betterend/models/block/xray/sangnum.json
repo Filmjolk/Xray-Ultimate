@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "minecraft:block/end_stone",
+    "east": "betterend:block/sangnum_side",
+    "north": "betterend:block/sangnum_side",
+    "particle": "betterend:block/sangnum_side",
+    "south": "betterend:block/sangnum_side",
+    "up": "betterend:block/sangnum_top",
+    "west": "betterend:block/sangnum_side"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "aether:block/natural/aether_dirt",
+    "east": "aether_redux:block/natural/avelium_side",
+    "north": "aether_redux:block/natural/avelium_side",
+    "particle": "aether_redux:block/natural/avelium_side",
+    "south": "aether_redux:block/natural/avelium_side",
+    "up": "aether_redux:block/natural/avelium_top",
+    "west": "aether_redux:block/natural/avelium_side"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "biomesoplenty:block/white_sandstone_bottom",
+    "east": "biomesoplenty:block/white_sandstone",
+    "north": "biomesoplenty:block/white_sandstone",
+    "particle": "biomesoplenty:block/white_sandstone",
+    "south": "biomesoplenty:block/white_sandstone",
+    "up": "biomesoplenty:block/white_sandstone_top",
+    "west": "biomesoplenty:block/white_sandstone"
+  }
+}

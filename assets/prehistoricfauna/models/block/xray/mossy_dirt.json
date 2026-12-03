@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "minecraft:block/dirt",
+    "east": "prehistoricfauna:block/dirt_moss",
+    "north": "prehistoricfauna:block/dirt_moss",
+    "particle": "minecraft:block/dirt",
+    "south": "prehistoricfauna:block/dirt_moss",
+    "up": "prehistoricfauna:block/dirt_moss_top",
+    "west": "prehistoricfauna:block/dirt_moss"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "biomesoplenty:block/xray/brimstone"
+      },
+      {
+        "model": "biomesoplenty:block/xray/brimstone",
+        "y": 90
+      },
+      {
+        "model": "biomesoplenty:block/xray/brimstone",
+        "y": 180
+      },
+      {
+        "model": "biomesoplenty:block/xray/brimstone",
+        "y": 270
+      }
+    ]
+  }
+}

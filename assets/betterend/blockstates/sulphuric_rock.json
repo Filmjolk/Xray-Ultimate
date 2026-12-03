@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "betterend:block/xray/sulphuric_rock"
+      },
+      {
+        "model": "betterend:block/xray/sulphuric_rock",
+        "y": 90
+      },
+      {
+        "model": "betterend:block/xray/sulphuric_rock",
+        "y": 180
+      },
+      {
+        "model": "betterend:block/xray/sulphuric_rock",
+        "y": 270
+      }
+    ]
+  }
+}

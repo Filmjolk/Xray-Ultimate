@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "minecraft:block/end_stone",
+    "east": "eldritch_end:block/hasturian_moss",
+    "north": "eldritch_end:block/hasturian_moss",
+    "particle": "eldritch_end:block/hasturian_moss",
+    "south": "eldritch_end:block/hasturian_moss",
+    "up": "eldritch_end:block/hasturian_moss_top",
+    "west": "eldritch_end:block/hasturian_moss"
+  }
+}

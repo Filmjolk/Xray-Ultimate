@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "biomeswevegone:block/white_dacite",
+    "east": "biomeswevegone:block/white_podzol_dacite",
+    "north": "biomeswevegone:block/white_podzol_dacite",
+    "particle": "biomeswevegone:block/white_podzol_dacite",
+    "south": "biomeswevegone:block/white_podzol_dacite",
+    "up": "minecraft:block/podzol_top",
+    "west": "biomeswevegone:block/white_podzol_dacite"
+  }
+}

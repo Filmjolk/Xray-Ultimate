@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "eternal_starlight:block/dusted_gravel",
+    "east": "eternal_starlight:block/mossy_dusted_gravel_side",
+    "north": "eternal_starlight:block/mossy_dusted_gravel_side",
+    "particle": "eternal_starlight:block/mossy_dusted_gravel_side",
+    "south": "eternal_starlight:block/mossy_dusted_gravel_side",
+    "up": "eternal_starlight:block/glowing_mossy_dusted_gravel_top",
+    "west": "eternal_starlight:block/mossy_dusted_gravel_side"
+  }
+}

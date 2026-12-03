@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "pixelmon:block/xray/ultra_space/sand"
+      },
+      {
+        "model": "pixelmon:block/xray/ultra_space/sand",
+        "y": 90
+      },
+      {
+        "model": "pixelmon:block/xray/ultra_space/sand",
+        "y": 180
+      },
+      {
+        "model": "pixelmon:block/xray/ultra_space/sand",
+        "y": 270
+      }
+    ]
+  }
+}

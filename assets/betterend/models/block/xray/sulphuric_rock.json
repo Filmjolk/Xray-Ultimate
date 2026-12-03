@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "betterend:block/sulphuric_rock_top",
+    "east": "betterend:block/sulphuric_rock",
+    "north": "betterend:block/sulphuric_rock",
+    "particle": "betterend:block/sulphuric_rock",
+    "south": "betterend:block/sulphuric_rock",
+    "up": "betterend:block/sulphuric_rock_top",
+    "west": "betterend:block/sulphuric_rock"
+  }
+}

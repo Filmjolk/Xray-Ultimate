@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "caverns_and_chasms:block/cylindrite_top",
+    "east": "caverns_and_chasms:block/cylindrite",
+    "north": "caverns_and_chasms:block/cylindrite",
+    "particle": "caverns_and_chasms:block/cylindrite",
+    "south": "caverns_and_chasms:block/cylindrite",
+    "up": "caverns_and_chasms:block/cylindrite_top",
+    "west": "caverns_and_chasms:block/cylindrite"
+  }
+}

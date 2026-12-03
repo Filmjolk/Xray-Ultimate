@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "allthemodium:block/ancient_podzol_bottom",
+    "east": "allthemodium:block/ancient_podzol_side",
+    "north": "allthemodium:block/ancient_podzol_side",
+    "particle": "allthemodium:block/ancient_podzol_side",
+    "south": "allthemodium:block/ancient_podzol_side",
+    "up": "allthemodium:block/ancient_podzol_top",
+    "west": "allthemodium:block/ancient_podzol_side"
+  }
+}

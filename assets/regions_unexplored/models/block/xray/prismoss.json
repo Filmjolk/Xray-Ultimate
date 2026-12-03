@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "minecraft:block/stone",
+    "east": "regions_unexplored:block/viridescent_nylium_side",
+    "north": "regions_unexplored:block/viridescent_nylium_side",
+    "particle": "minecraft:block/stone",
+    "south": "regions_unexplored:block/viridescent_nylium_side",
+    "up": "regions_unexplored:block/prismoss_overlay_top",
+    "west": "regions_unexplored:block/viridescent_nylium_side"
+  }
+}

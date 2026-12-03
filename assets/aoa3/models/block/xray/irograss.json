@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "aoa3:block/irostone",
+    "east": "aoa3:block/irograss_side",
+    "north": "aoa3:block/irograss_side",
+    "particle": "aoa3:block/irograss_side",
+    "south": "aoa3:block/irograss_side",
+    "up": "aoa3:block/irograss_top",
+    "west": "aoa3:block/irograss_side"
+  }
+}

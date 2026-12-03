@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "regions_unexplored:block/xray/volcanic_ash"
+      },
+      {
+        "model": "regions_unexplored:block/xray/volcanic_ash_mirrored"
+      }
+    ]
+  }
+}

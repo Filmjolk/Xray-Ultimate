@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "biomesoplenty:block/xray/null_end_stone"
+      },
+      {
+        "model": "biomesoplenty:block/xray/null_end_stone_alt"
+      }
+    ]
+  }
+}

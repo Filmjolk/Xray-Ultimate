@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "biomesoplenty:block/xray/porous_flesh"
+      },
+      {
+        "model": "biomesoplenty:block/xray/porous_flesh",
+        "y": 90
+      },
+      {
+        "model": "biomesoplenty:block/xray/porous_flesh",
+        "y": 180
+      },
+      {
+        "model": "biomesoplenty:block/xray/porous_flesh",
+        "y": 270
+      }
+    ]
+  }
+}

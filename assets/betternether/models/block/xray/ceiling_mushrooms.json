@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "betternether:block/ceiling_mushrooms_bottom",
+    "east": "betternether:block/ceiling_mushrooms_side",
+    "north": "betternether:block/ceiling_mushrooms_side",
+    "particle": "betternether:block/ceiling_mushrooms_side",
+    "south": "betternether:block/ceiling_mushrooms_side",
+    "up": "minecraft:block/netherrack",
+    "west": "betternether:block/ceiling_mushrooms_side"
+  }
+}

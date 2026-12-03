@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "gcyr:block/xray/proxima_centauri_b_turf"
+      },
+      {
+        "model": "gcyr:block/xray/proxima_centauri_b_turf",
+        "y": 180
+      },
+      {
+        "model": "gcyr:block/xray/proxima_centauri_b_turf_mirrored"
+      },
+      {
+        "model": "gcyr:block/xray/proxima_centauri_b_turf_mirrored",
+        "y": 180
+      }
+    ]
+  }
+}

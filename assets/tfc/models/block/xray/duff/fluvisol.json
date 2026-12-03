@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "tfc:block/dirt/fluvisol",
+    "east": "tfc:block/dirt/fluvisol",
+    "north": "tfc:block/dirt/fluvisol",
+    "particle": "tfc:block/dirt/fluvisol",
+    "south": "tfc:block/dirt/fluvisol",
+    "up": "tfc:block/duff_top",
+    "west": "tfc:block/dirt/fluvisol"
+  }
+}

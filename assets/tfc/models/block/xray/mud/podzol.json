@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "tfc:block/mud/podzol_top",
+    "east": "tfc:block/mud/podzol",
+    "north": "tfc:block/mud/podzol",
+    "particle": "tfc:block/mud/podzol",
+    "south": "tfc:block/mud/podzol",
+    "up": "tfc:block/mud/podzol_top",
+    "west": "tfc:block/mud/podzol"
+  }
+}

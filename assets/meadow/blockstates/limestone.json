@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "meadow:block/xray/limestone",
+        "weight": 1
+      },
+      {
+        "model": "meadow:block/xray/limestone",
+        "weight": 1,
+        "y": 180
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "blue_skies:block/stone/crystal_sandstone_bottom",
+    "east": "blue_skies:block/stone/crystal_sandstone",
+    "north": "blue_skies:block/stone/crystal_sandstone",
+    "particle": "blue_skies:block/stone/crystal_sandstone",
+    "south": "blue_skies:block/stone/crystal_sandstone",
+    "up": "blue_skies:block/stone/crystal_sandstone_top",
+    "west": "blue_skies:block/stone/crystal_sandstone"
+  }
+}

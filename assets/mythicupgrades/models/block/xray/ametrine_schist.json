@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/cube_all",
+  "textures": {
+    "all": "mythicupgrades:block/ametrine_schist"
+  }
+}

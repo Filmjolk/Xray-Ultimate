@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/xray/grass_xray",
+  "textures": {
+    "bottom": "aoa3:block/precasian_soil",
+    "overlay": "aoa3:block/precasian_grass_side_overlay",
+    "particle": "aoa3:block/precasian_grass_side",
+    "side": "aoa3:block/precasian_grass_side",
+    "top": "aoa3:block/precasian_grass_top"
+  }
+}

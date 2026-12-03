@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/solid_all",
+  "textures": {
+    "all": "gamma_creatures:block/adamita_diamante"
+  }
+}

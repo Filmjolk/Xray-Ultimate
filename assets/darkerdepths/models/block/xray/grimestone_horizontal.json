@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "darkerdepths:block/grimestone_top",
+    "east": "darkerdepths:block/grimestone",
+    "north": "darkerdepths:block/grimestone",
+    "particle": "darkerdepths:block/grimestone",
+    "south": "darkerdepths:block/grimestone",
+    "up": "darkerdepths:block/grimestone_top",
+    "west": "darkerdepths:block/grimestone"
+  }
+}

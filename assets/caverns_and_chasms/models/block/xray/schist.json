@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "caverns_and_chasms:block/schist_top",
+    "east": "caverns_and_chasms:block/schist",
+    "north": "caverns_and_chasms:block/schist",
+    "particle": "caverns_and_chasms:block/schist",
+    "south": "caverns_and_chasms:block/schist",
+    "up": "caverns_and_chasms:block/schist_top",
+    "west": "caverns_and_chasms:block/schist"
+  }
+}

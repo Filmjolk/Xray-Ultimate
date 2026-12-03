@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "eternal_starlight:block/xray/dimslag"
+      },
+      {
+        "model": "eternal_starlight:block/xray/dimslag",
+        "y": 270
+      },
+      {
+        "model": "eternal_starlight:block/xray/dimslag",
+        "y": 180
+      },
+      {
+        "model": "eternal_starlight:block/xray/dimslag",
+        "y": 90
+      }
+    ]
+  }
+}

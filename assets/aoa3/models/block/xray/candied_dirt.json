@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "aoa3:block/candied_dirt_bottom",
+    "east": "aoa3:block/candied_dirt",
+    "north": "aoa3:block/candied_dirt",
+    "particle": "aoa3:block/candied_dirt",
+    "south": "aoa3:block/candied_dirt",
+    "up": "aoa3:block/candied_dirt_top",
+    "west": "aoa3:block/candied_dirt"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "aether:block/natural/aether_dirt",
+    "east": "aether_redux:block/natural/blighted_aether_grass_block_side_snow",
+    "north": "aether_redux:block/natural/blighted_aether_grass_block_side_snow",
+    "particle": "aether_redux:block/natural/blighted_aether_grass_block_side_snow",
+    "south": "aether_redux:block/natural/blighted_aether_grass_block_side_snow",
+    "up": "aether:block/natural/aether_grass_block_top",
+    "west": "aether_redux:block/natural/blighted_aether_grass_block_side_snow"
+  }
+}

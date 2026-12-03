@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "aether:block/xray/quicksoil"
+      },
+      {
+        "model": "aether:block/xray/quicksoil",
+        "y": 90
+      },
+      {
+        "model": "aether:block/xray/quicksoil",
+        "y": 180
+      },
+      {
+        "model": "aether:block/xray/quicksoil",
+        "y": 270
+      }
+    ]
+  }
+}

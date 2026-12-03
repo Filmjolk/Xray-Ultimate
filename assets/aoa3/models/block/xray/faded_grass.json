@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "aoa3:block/blackened_soil",
+    "east": "aoa3:block/faded_grass_side",
+    "north": "aoa3:block/faded_grass_side",
+    "particle": "aoa3:block/faded_grass_side",
+    "south": "aoa3:block/faded_grass_side",
+    "up": "aoa3:block/faded_grass_top",
+    "west": "aoa3:block/faded_grass_side"
+  }
+}

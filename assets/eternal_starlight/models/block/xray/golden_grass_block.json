@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "eternal_starlight:block/nightfall_dirt",
+    "east": "eternal_starlight:block/golden_grass_block_side",
+    "north": "eternal_starlight:block/golden_grass_block_side",
+    "particle": "eternal_starlight:block/golden_grass_block_side",
+    "south": "eternal_starlight:block/golden_grass_block_side",
+    "up": "eternal_starlight:block/golden_grass_block_top",
+    "west": "eternal_starlight:block/golden_grass_block_side"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "atmospheric:block/red_arid_sandstone_bottom",
+    "east": "atmospheric:block/red_arid_sandstone",
+    "north": "atmospheric:block/red_arid_sandstone",
+    "particle": "atmospheric:block/red_arid_sandstone",
+    "south": "atmospheric:block/red_arid_sandstone",
+    "up": "atmospheric:block/red_arid_sandstone_top",
+    "west": "atmospheric:block/red_arid_sandstone"
+  }
+}

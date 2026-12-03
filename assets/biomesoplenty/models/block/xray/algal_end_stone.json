@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "minecraft:block/end_stone",
+    "east": "biomesoplenty:block/algal_end_stone_side",
+    "north": "biomesoplenty:block/algal_end_stone_side",
+    "particle": "biomesoplenty:block/algal_end_stone_side",
+    "south": "biomesoplenty:block/algal_end_stone_side",
+    "up": "biomesoplenty:block/algal_end_stone",
+    "west": "biomesoplenty:block/algal_end_stone_side"
+  }
+}

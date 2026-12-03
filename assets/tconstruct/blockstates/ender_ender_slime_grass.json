@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "snowy=false": {
+      "model": "tconstruct:block/xray/slime/dirt/ender/grass"
+    },
+    "snowy=true": {
+      "model": "tconstruct:block/xray/slime/dirt/ender/snowy_grass"
+    }
+  }
+}

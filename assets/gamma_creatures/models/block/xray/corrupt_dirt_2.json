@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "gamma_creatures:block/dirt222",
+    "east": "gamma_creatures:block/dirt22",
+    "north": "gamma_creatures:block/dirt22",
+    "particle": "gamma_creatures:block/dirt222",
+    "south": "gamma_creatures:block/dirt22",
+    "up": "gamma_creatures:block/dirt2",
+    "west": "gamma_creatures:block/dirt22"
+  }
+}
