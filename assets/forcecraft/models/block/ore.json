@@ -1,4 +1,5 @@
 {
+	"ambientocclusion": false,
 	"textures": {
 		"ore": "minecraft:block/stone",
 		"stone": "minecraft:block/stone",

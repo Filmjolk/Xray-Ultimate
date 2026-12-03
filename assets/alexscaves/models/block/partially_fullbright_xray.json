@@ -3,6 +3,9 @@
     "elements": [
         {   "from": [ 0, 0, 0 ],
             "to": [ 16, 16, 16 ],
+            "light_emission": 15,
+            "forge_data": {"block_light": 15, "sky_light": 15},
+            "neoforge_data": {"block_light": 15, "sky_light": 15},
             "faces": {
                 "down":  { "texture": "#base" },
                 "up":    { "texture": "#base" },
@@ -15,6 +18,9 @@
         {   "from": [ 0, 0, 0 ],
             "to": [ 16, 16, 16 ],
             "shade": false, "shade_direction_override": "up",
+            "light_emission": 15,
+            "forge_data": {"block_light": 15, "sky_light": 15},
+            "neoforge_data": {"block_light": 15, "sky_light": 15},
             "faces": {
                 "down":  { "texture": "#fullbright" },
                 "up":    { "texture": "#fullbright" },

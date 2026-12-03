@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/xray/leaves",
   "textures": {
-    "all": "twilightforest:block/dark_leaves"
+    "all": "twilightforest:block/darkwood_leaves"
   }
 }

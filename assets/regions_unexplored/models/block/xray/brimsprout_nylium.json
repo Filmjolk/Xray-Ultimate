@@ -2,11 +2,11 @@
   "parent": "minecraft:block/xray/cube",
   "textures": {
     "down": "minecraft:block/netherrack",
-    "up": "regions_unexplored:block/brimsprout_nylium",
+    "up": "regions_unexplored:block/brimsprout_nylium_side",
     "north": "regions_unexplored:block/brimsprout_nylium_side",
     "east": "regions_unexplored:block/brimsprout_nylium_side",
     "south": "regions_unexplored:block/brimsprout_nylium_side",
     "west": "regions_unexplored:block/brimsprout_nylium_side",
-    "particle": "regions_unexplored:block/brimsprout_nylium"
+    "particle": "regions_unexplored:block/brimsprout_nylium_side"
   }
 }

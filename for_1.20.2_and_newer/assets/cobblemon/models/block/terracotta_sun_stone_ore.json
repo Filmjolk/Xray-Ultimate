@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/solid_all",
+  "textures": {
+    "all": "cobblemon:block/evolution/terracotta_sun_stone_ore"
+  }
+}

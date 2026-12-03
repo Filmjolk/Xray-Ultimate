@@ -1,23 +1,12 @@
 {
-    "parent": "minecraft:block/xray/cube",
-	"textures": {
-		"particle": "atmospheric:block/crustose_log_up",
-		"1": "atmospheric:block/crustose_top",
-		"2": "atmospheric:block/aspen_log_top",
-		"5": "atmospheric:block/crustose_log_up"
-	},
-	"elements": [
-		{
-			"from": [0, 0, 0],
-			"to": [16, 16, 16],
-			"faces": {
-				"north": {"uv": [0, 0, 16, 16], "texture": "#5"},
-				"east": {"uv": [0, 0, 16, 16], "texture": "#5"},
-				"south": {"uv": [0, 0, 16, 16], "texture": "#5"},
-				"west": {"uv": [0, 0, 16, 16], "texture": "#5"},
-				"up": {"uv": [0, 0, 16, 16], "texture": "#1"},
-				"down": {"uv": [0, 0, 16, 16], "texture": "#2"}
-			}
-		}
-	]
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "particle": "atmospheric:block/crustose_log_up",
+    "down": "atmospheric:block/aspen_log_top",
+    "up": "atmospheric:block/crustose_top",
+    "north": "atmospheric:block/crustose_log_up",
+    "east": "atmospheric:block/crustose_log_up",
+    "south": "atmospheric:block/crustose_log_up",
+    "west": "atmospheric:block/crustose_log_up"
+  }
 }

@@ -2,6 +2,7 @@
   "parent": "minecraft:block/solid_all",
   "elements": [
     {
+      "neoforge_data": {"block_light": 15, "sky_light": 15},
       "faces": {
         "down": {
           "texture": "#all"

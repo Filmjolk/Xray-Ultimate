@@ -13,6 +13,9 @@
 {
     "from": [ 0, 0, 0 ],
     "to": [ 16, 16, 16 ],
+    "light_emission": 15,
+    "forge_data": {"block_light": 15, "sky_light": 15},
+    "neoforge_data": {"block_light": 15, "sky_light": 15},
     "faces": {
         "down":  { "uv": [ 0, 0, 16, 16 ], "texture": "#down" },
         "up":    { "uv": [ 0, 0, 16, 16 ], "texture": "#up" },
@@ -26,6 +29,9 @@
 {
     "from": [ 5, -0.01, 5 ],
     "to": [ 11, 16.01, 11 ],
+    "light_emission": 15,
+    "forge_data": {"block_light": 15, "sky_light": 15},
+    "neoforge_data": {"block_light": 15, "sky_light": 15},
     "faces": {
         "down":  { "uv": [ 11, 11, 5, 5 ], "texture": "#particle" },
         "up":    { "uv": [ 5, 5, 11, 11 ], "texture": "#particle" }
@@ -34,6 +40,9 @@
 {
     "from": [ -0.01, 5, 5 ],
     "to": [ 16.01, 11, 11 ],
+    "light_emission": 15,
+    "forge_data": {"block_light": 15, "sky_light": 15},
+    "neoforge_data": {"block_light": 15, "sky_light": 15},
     "faces": {
         "west":  { "uv": [ 5, 5, 11, 11 ], "texture": "#particle" },
         "east":  { "uv": [ 5, 5, 11, 11 ], "texture": "#particle" }
@@ -42,6 +51,9 @@
 {
     "from": [ 5, 5, -0.01 ],
     "to": [ 11, 11, 16.01 ],
+    "light_emission": 15,
+    "forge_data": {"block_light": 15, "sky_light": 15},
+    "neoforge_data": {"block_light": 15, "sky_light": 15},
     "faces": {
         "north": { "uv": [ 5, 5, 11, 11 ], "texture": "#particle" },
         "south": { "uv": [ 5, 5, 11, 11 ], "texture": "#particle" }

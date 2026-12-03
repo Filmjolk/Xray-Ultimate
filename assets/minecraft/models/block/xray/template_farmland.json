@@ -1,5 +1,6 @@
 {
 	"parent": "minecraft:block/block",
+	"textures": {"particle": "#dirt"},
 	"elements": [
 		{
 			"from": [0, 0, 0],

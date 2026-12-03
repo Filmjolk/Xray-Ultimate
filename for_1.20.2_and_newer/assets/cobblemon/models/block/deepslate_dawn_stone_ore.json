@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/solid_all",
+  "textures": {
+    "all": "cobblemon:block/evolution/deepslate_dawn_stone_ore"
+  }
+}

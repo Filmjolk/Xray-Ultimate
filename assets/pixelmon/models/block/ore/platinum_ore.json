@@ -1,7 +1,6 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/solid_all",
   "textures": {
-    "particle": "pixelmon:block/ore/platinum_ore",
     "all": "pixelmon:block/ore/platinum_ore"
   }
 }
