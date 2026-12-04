@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "ecologics:block/stripped_maple_log",
+    "side": "ecologics:block/stripped_maple_log"
+  }
+}

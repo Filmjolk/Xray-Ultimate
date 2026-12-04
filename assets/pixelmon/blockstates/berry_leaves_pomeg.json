@@ -1,0 +1,34 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "pixelmon:block/xray/berry_tree/pomeg/leaves"
+        }
+      ],
+      "when": {
+        "age": "0"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "pixelmon:block/xray/berry_tree/pomeg/bloom"
+        }
+      ],
+      "when": {
+        "age": "1"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "pixelmon:block/xray/berry_tree/pomeg/berry"
+        }
+      ],
+      "when": {
+        "age": "2"
+      }
+    }
+  ]
+}

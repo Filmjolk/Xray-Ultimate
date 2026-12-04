@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "ecologics:block/stripped_azalea_log_top",
+    "side": "ecologics:block/stripped_azalea_log"
+  }
+}

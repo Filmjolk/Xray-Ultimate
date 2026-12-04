@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "prehistoricfauna:block/taxodium_log_top",
+    "side": "prehistoricfauna:block/taxodium_log"
+  }
+}

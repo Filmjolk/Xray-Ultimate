@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "prehistoricfauna:block/zamites_log_top",
+    "side": "prehistoricfauna:block/zamites_log"
+  }
+}

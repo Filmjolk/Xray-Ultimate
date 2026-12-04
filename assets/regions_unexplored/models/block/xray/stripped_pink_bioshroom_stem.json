@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "regions_unexplored:block/stripped_pink_bioshroom_stem_top",
+    "east": "regions_unexplored:block/stripped_pink_bioshroom_stem",
+    "north": "regions_unexplored:block/stripped_pink_bioshroom_stem",
+    "particle": "regions_unexplored:block/stripped_pink_bioshroom_stem_top",
+    "south": "regions_unexplored:block/stripped_pink_bioshroom_stem",
+    "up": "regions_unexplored:block/stripped_pink_bioshroom_stem_top",
+    "west": "regions_unexplored:block/stripped_pink_bioshroom_stem"
+  }
+}

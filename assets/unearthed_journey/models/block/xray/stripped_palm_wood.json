@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "solid",
+  "textures": {
+    "down": "unearthed_journey:block/stripped_palm_log_wall",
+    "east": "unearthed_journey:block/stripped_palm_log_wall",
+    "north": "unearthed_journey:block/stripped_palm_log_wall",
+    "particle": "unearthed_journey:block/stripped_palm_log_wall",
+    "south": "unearthed_journey:block/stripped_palm_log_wall",
+    "up": "unearthed_journey:block/stripped_palm_log_wall",
+    "west": "unearthed_journey:block/stripped_palm_log_wall"
+  }
+}

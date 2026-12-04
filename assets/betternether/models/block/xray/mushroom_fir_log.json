@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "betternether:block/mushroom_fir_log_top",
+    "east": "betternether:block/mushroom_fir_bark",
+    "north": "betternether:block/mushroom_fir_bark",
+    "particle": "betternether:block/mushroom_fir_bark",
+    "south": "betternether:block/mushroom_fir_bark",
+    "up": "betternether:block/mushroom_fir_log_top",
+    "west": "betternether:block/mushroom_fir_bark"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "tfc:block/wood/leaves/palm_top",
+    "east": "tfc:block/wood/leaves/palm",
+    "north": "tfc:block/wood/leaves/palm",
+    "particle": "tfc:block/wood/leaves/palm",
+    "south": "tfc:block/wood/leaves/palm",
+    "up": "tfc:block/wood/leaves/palm_top",
+    "west": "tfc:block/wood/leaves/palm"
+  }
+}

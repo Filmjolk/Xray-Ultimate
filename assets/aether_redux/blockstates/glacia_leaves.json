@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "snowy=false": {
+      "model": "aether_redux:block/xray/glacia_leaves"
+    },
+    "snowy=true": {
+      "model": "aether_redux:block/xray/glacia_leaves"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/cube_all",
+  "textures": {
+    "all": "pixelmon:block/apricorn_tree/leaves_apricorn_white_berry"
+  }
+}

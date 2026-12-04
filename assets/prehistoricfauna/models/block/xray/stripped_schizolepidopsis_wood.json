@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "prehistoricfauna:block/stripped_schizolepidopsis_log",
+    "side": "prehistoricfauna:block/stripped_schizolepidopsis_log"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "tfc:block/wood/leaves/dense_leaves/willow_top",
+    "east": "tfc:block/wood/leaves/dense_leaves/willow",
+    "north": "tfc:block/wood/leaves/dense_leaves/willow",
+    "particle": "tfc:block/wood/leaves/dense_leaves/willow",
+    "south": "tfc:block/wood/leaves/dense_leaves/willow",
+    "up": "tfc:block/wood/leaves/dense_leaves/willow_top",
+    "west": "tfc:block/wood/leaves/dense_leaves/willow"
+  }
+}

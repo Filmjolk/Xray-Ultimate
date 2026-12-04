@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "prehistoricfauna:block/petrified_wood_top",
+    "side": "prehistoricfauna:block/petrified_wood"
+  }
+}

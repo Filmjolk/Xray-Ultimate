@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "techreborn:block/rubber_log_top",
+    "east": "techreborn:block/rubber_log_side",
+    "north": "techreborn:block/rubber_log_sap",
+    "particle": "techreborn:block/rubber_log_sap",
+    "south": "techreborn:block/rubber_log_side",
+    "up": "techreborn:block/rubber_log_top",
+    "west": "techreborn:block/rubber_log_side"
+  }
+}

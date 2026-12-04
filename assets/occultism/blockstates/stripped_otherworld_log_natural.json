@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "axis=x,uncovered=false": {
+      "model": "minecraft:block/xray/stripped_oak_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,uncovered=true": {
+      "model": "occultism:block/xray/stripped_otherworld_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,uncovered=false": {
+      "model": "minecraft:block/xray/stripped_oak_log"
+    },
+    "axis=y,uncovered=true": {
+      "model": "occultism:block/xray/stripped_otherworld_log"
+    },
+    "axis=z,uncovered=false": {
+      "model": "minecraft:block/xray/stripped_oak_log",
+      "x": 90
+    },
+    "axis=z,uncovered=true": {
+      "model": "occultism:block/xray/stripped_otherworld_log",
+      "x": 90
+    }
+  }
+}

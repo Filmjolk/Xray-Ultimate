@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "axis=x,cut=false": {
+      "model": "bewitchment:block/xray/dragons_blood_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,cut=true": {
+      "model": "bewitchment:block/xray/dragons_blood_log_cut",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,cut=false": {
+      "model": "bewitchment:block/xray/dragons_blood_log"
+    },
+    "axis=y,cut=true": {
+      "model": "bewitchment:block/xray/dragons_blood_log_cut"
+    },
+    "axis=z,cut=false": {
+      "model": "bewitchment:block/xray/dragons_blood_log",
+      "x": 90
+    },
+    "axis=z,cut=true": {
+      "model": "bewitchment:block/xray/dragons_blood_log_cut",
+      "x": 90
+    }
+  }
+}

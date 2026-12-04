@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "meadow:block/pine_log_top",
+    "side": "meadow:block/pine_log_side"
+  }
+}

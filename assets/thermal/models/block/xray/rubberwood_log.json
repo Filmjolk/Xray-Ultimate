@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "thermal:block/rubberwood_log_top",
+    "side": "thermal:block/rubberwood_log"
+  }
+}

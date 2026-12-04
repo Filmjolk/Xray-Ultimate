@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/cube_all",
+  "textures": {
+    "all": "cobblemon:block/stripped_apricorn_log"
+  }
+}

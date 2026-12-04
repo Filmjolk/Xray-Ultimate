@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "betternether:block/rubeus_log_side",
+    "east": "betternether:block/rubeus_log_side_blend",
+    "north": "betternether:block/rubeus_log_side_blend",
+    "particle": "betternether:block/rubeus_log_side_blend",
+    "south": "betternether:block/rubeus_log_side_blend",
+    "up": "betternether:block/stripped_rubeus_log_side",
+    "west": "betternether:block/rubeus_log_side_blend"
+  }
+}

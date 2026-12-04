@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "meadow:block/xray/alpine_birch_leaves"
+    },
+    "hanging=true": {
+      "model": "meadow:block/xray/alpine_birch_leaves_hanging"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "pixelmon:block/xray/apricorn_tree/red/leaves"
+        }
+      ],
+      "when": {
+        "age": "0"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "pixelmon:block/xray/apricorn_tree/red/bloom"
+        }
+      ],
+      "when": {
+        "age": "1"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "pixelmon:block/xray/apricorn_tree/red/berry"
+        }
+      ],
+      "when": {
+        "age": "2"
+      }
+    }
+  ]
+}

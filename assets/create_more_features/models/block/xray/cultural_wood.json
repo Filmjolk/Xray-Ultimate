@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_all",
+  "render_type": "solid",
+  "textures": {
+    "all": "create_more_features:block/cultural_log_side"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "iceandfire:block/xray/dreadwood_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "iceandfire:block/xray/dreadwood_log"
+    },
+    "axis=z": {
+      "model": "iceandfire:block/xray/dreadwood_log",
+      "x": 90
+    }
+  }
+}

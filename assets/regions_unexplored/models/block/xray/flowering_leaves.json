@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_all",
+  "render_type": "cutout",
+  "textures": {
+    "all": "regions_unexplored:block/flowering_leaves_flower"
+  }
+}

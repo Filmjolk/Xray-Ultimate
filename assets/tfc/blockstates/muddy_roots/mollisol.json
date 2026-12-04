@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "tfc:block/xray/muddy_roots/mollisol",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "tfc:block/xray/muddy_roots/mollisol"
+    },
+    "axis=z": {
+      "model": "tfc:block/xray/muddy_roots/mollisol",
+      "x": 90
+    }
+  }
+}

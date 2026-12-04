@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "prehistoricfauna:block/schilderia_log_top",
+    "side": "prehistoricfauna:block/schilderia_log"
+  }
+}

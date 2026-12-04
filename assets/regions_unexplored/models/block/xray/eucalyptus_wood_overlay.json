@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/leaves",
+  "render_type": "cutout",
+  "textures": {
+    "all": "regions_unexplored:block/eucalyptus_log_overlay"
+  }
+}

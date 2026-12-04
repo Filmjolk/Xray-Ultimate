@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "down": "aether_redux:block/natural/blightwillow_log_top",
+    "east": "aether_redux:block/natural/sporing_blightwillow_log",
+    "north": "aether_redux:block/natural/sporing_blightwillow_log",
+    "particle": "aether_redux:block/natural/sporing_blightwillow_log",
+    "south": "aether_redux:block/natural/sporing_blightwillow_log",
+    "up": "aether_redux:block/natural/blightwillow_log_top",
+    "west": "aether_redux:block/natural/sporing_blightwillow_log"
+  }
+}

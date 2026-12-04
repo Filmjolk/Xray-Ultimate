@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "deeperdarker:block/stripped_echo_log",
+    "side": "deeperdarker:block/stripped_echo_log"
+  }
+}

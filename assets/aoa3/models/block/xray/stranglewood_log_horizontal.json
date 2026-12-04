@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "minecraft:cutout_mipped",
+  "textures": {
+    "down": "aoa3:block/stranglewood_log_top",
+    "east": "aoa3:block/stranglewood_log",
+    "north": "aoa3:block/stranglewood_log",
+    "particle": "aoa3:block/stranglewood_log",
+    "south": "aoa3:block/stranglewood_log",
+    "up": "aoa3:block/stranglewood_log_top",
+    "west": "aoa3:block/stranglewood_log"
+  }
+}

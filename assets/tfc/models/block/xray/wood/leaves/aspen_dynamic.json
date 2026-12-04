@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/leaves",
+  "textures": {
+    "all": "tfc:block/wood/leaves/dense_leaves/aspen"
+  }
+}

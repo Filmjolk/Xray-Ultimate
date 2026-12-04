@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "solid",
+  "textures": {
+    "down": "gamma_creatures:block/arce_rojo_tronco_corteza_top",
+    "east": "gamma_creatures:block/arce_rojo_tronco_corteza",
+    "north": "gamma_creatures:block/arce_rojo_tronco_corteza",
+    "particle": "gamma_creatures:block/arce_rojo_tronco_corteza_top",
+    "south": "gamma_creatures:block/arce_rojo_tronco_corteza",
+    "up": "gamma_creatures:block/arce_rojo_tronco_corteza_top",
+    "west": "gamma_creatures:block/arce_rojo_tronco_corteza"
+  }
+}

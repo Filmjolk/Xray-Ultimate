@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "techreborn:block/xray/rubber/rubber_log_stripped",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "techreborn:block/xray/rubber/rubber_log_stripped"
+    },
+    "axis=z": {
+      "model": "techreborn:block/xray/rubber/rubber_log_stripped",
+      "x": 90
+    }
+  }
+}

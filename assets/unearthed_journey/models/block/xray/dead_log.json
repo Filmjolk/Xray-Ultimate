@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "solid",
+  "textures": {
+    "down": "unearthed_journey:block/dead_log_top1",
+    "east": "unearthed_journey:block/dead_log1",
+    "north": "unearthed_journey:block/dead_log1",
+    "particle": "unearthed_journey:block/dead_log_top1",
+    "south": "unearthed_journey:block/dead_log1",
+    "up": "unearthed_journey:block/dead_log_top1",
+    "west": "unearthed_journey:block/dead_log1"
+  }
+}

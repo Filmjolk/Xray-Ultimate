@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/leaves",
+  "textures": {
+    "all": "alexscaves:block/ancient_leaves"
+  }
+}

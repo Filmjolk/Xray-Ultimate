@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "galosphere:block/opal_log_top",
+    "side": "galosphere:block/opal_log"
+  }
+}

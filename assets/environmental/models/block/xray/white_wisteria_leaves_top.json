@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "environmental:block/white_wisteria_leaves",
+    "east": "environmental:block/white_wisteria_leaves_top",
+    "north": "environmental:block/white_wisteria_leaves_top",
+    "particle": "environmental:block/white_wisteria_leaves_top",
+    "south": "environmental:block/white_wisteria_leaves_top",
+    "up": "environmental:block/wisteria_leaves",
+    "west": "environmental:block/white_wisteria_leaves_top"
+  }
+}

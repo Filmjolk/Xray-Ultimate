@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "uniquematerials:block/mahogany_log",
+    "side": "uniquematerials:block/mahogany_log"
+  }
+}

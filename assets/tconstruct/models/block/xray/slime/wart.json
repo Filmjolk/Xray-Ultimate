@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/leaves",
+  "textures": {
+    "all": "tconstruct:block/slime/foliage/wart"
+  }
+}

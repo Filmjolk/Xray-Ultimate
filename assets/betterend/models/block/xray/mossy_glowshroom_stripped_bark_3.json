@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/cube_all",
+  "textures": {
+    "all": "betterend:block/mossy_glowshroom_stripped_log_side_3"
+  }
+}

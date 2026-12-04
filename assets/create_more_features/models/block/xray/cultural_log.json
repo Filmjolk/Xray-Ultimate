@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "solid",
+  "textures": {
+    "down": "create_more_features:block/cultural_log_top",
+    "east": "create_more_features:block/cultural_log_side",
+    "north": "create_more_features:block/cultural_log_side",
+    "particle": "create_more_features:block/cultural_log_top",
+    "south": "create_more_features:block/cultural_log_side",
+    "up": "create_more_features:block/cultural_log_top",
+    "west": "create_more_features:block/cultural_log_side"
+  }
+}

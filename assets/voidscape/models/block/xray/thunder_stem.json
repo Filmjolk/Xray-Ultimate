@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "voidscape:block/thunder_stem_top",
+    "east": "voidscape:block/thunder_stem",
+    "north": "voidscape:block/thunder_stem",
+    "particle": "voidscape:block/thunder_stem",
+    "south": "voidscape:block/thunder_stem",
+    "up": "voidscape:block/thunder_stem_top",
+    "west": "voidscape:block/thunder_stem"
+  }
+}

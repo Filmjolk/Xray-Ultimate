@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "betternether:block/stalagnate_bark_top",
+    "east": "betternether:block/stalagnate_bark_side",
+    "north": "betternether:block/stalagnate_bark_side",
+    "particle": "betternether:block/stalagnate_bark_side",
+    "south": "betternether:block/stalagnate_bark_side",
+    "up": "betternether:block/stalagnate_bark_top",
+    "west": "betternether:block/stalagnate_bark_side"
+  }
+}

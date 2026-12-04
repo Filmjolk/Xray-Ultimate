@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "voidscape:block/xray/thunder_stem",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "voidscape:block/xray/thunder_stem"
+    },
+    "axis=z": {
+      "model": "voidscape:block/xray/thunder_stem",
+      "x": 90
+    }
+  }
+}

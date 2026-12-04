@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "down": "twilightforest:block/canopy_log",
+    "east": "twilightforest:block/canopy_log",
+    "north": "twilightforest:block/canopy_log_top",
+    "particle": "twilightforest:block/canopy_log",
+    "south": "twilightforest:block/canopy_log_top",
+    "up": "twilightforest:block/canopy_log",
+    "west": "twilightforest:block/canopy_log"
+  }
+}

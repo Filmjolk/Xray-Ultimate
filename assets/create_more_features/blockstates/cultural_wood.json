@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "create_more_features:block/xray/cultural_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "create_more_features:block/xray/cultural_wood"
+    },
+    "axis=z": {
+      "model": "create_more_features:block/xray/cultural_wood",
+      "x": 90
+    }
+  }
+}

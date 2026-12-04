@@ -1,0 +1,20 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "minecraft:block/xray/oak_leaves"
+      },
+      "when": {
+        "uncovered": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "occultism:block/xray/otherworld_leaves"
+      },
+      "when": {
+        "uncovered": "true"
+      }
+    }
+  ]
+}

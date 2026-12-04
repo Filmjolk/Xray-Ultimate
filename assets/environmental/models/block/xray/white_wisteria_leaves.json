@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/leaves",
+  "textures": {
+    "all": "environmental:block/white_wisteria_leaves"
+  }
+}

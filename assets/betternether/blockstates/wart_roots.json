@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "betternether:block/xray/wart_roots"
+      },
+      {
+        "model": "betternether:block/xray/wart_roots",
+        "y": 180
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "cutout",
+  "textures": {
+    "down": "alexscaves:block/thornwood/thornwood_log_top",
+    "east": "alexscaves:block/thornwood/thornwood_log",
+    "north": "alexscaves:block/thornwood/thornwood_log",
+    "particle": "alexscaves:block/thornwood/thornwood_log",
+    "south": "alexscaves:block/thornwood/thornwood_log",
+    "up": "alexscaves:block/thornwood/thornwood_log_top",
+    "west": "alexscaves:block/thornwood/thornwood_log"
+  }
+}

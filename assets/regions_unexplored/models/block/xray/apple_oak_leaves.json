@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/leaves",
+  "textures": {
+    "all": "regions_unexplored:block/apple_oak_leaves_stage_0"
+  }
+}

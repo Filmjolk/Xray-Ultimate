@@ -1,0 +1,34 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "pixelmon:block/xray/berry_tree/wepear/leaves"
+        }
+      ],
+      "when": {
+        "age": "0"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "pixelmon:block/xray/berry_tree/wepear/bloom"
+        }
+      ],
+      "when": {
+        "age": "1"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "pixelmon:block/xray/berry_tree/wepear/berry"
+        }
+      ],
+      "when": {
+        "age": "2"
+      }
+    }
+  ]
+}

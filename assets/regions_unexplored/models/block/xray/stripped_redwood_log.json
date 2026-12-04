@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "regions_unexplored:block/stripped_redwood_log_top",
+    "east": "regions_unexplored:block/stripped_redwood_log",
+    "north": "regions_unexplored:block/stripped_redwood_log",
+    "particle": "regions_unexplored:block/stripped_redwood_log_top",
+    "south": "regions_unexplored:block/stripped_redwood_log",
+    "up": "regions_unexplored:block/stripped_redwood_log_top",
+    "west": "regions_unexplored:block/stripped_redwood_log"
+  }
+}

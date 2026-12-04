@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "prehistoricfauna:block/liriodendrites_log",
+    "side": "prehistoricfauna:block/liriodendrites_log"
+  }
+}

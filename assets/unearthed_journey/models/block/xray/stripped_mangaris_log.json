@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "solid",
+  "textures": {
+    "down": "unearthed_journey:block/stripped_mangaris_top",
+    "east": "unearthed_journey:block/stripped_mangaris",
+    "north": "unearthed_journey:block/stripped_mangaris",
+    "particle": "unearthed_journey:block/stripped_mangaris_top",
+    "south": "unearthed_journey:block/stripped_mangaris",
+    "up": "unearthed_journey:block/stripped_mangaris_top",
+    "west": "unearthed_journey:block/stripped_mangaris"
+  }
+}

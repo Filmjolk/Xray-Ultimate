@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/leaves",
+  "textures": {
+    "all": "create_more_features:block/cultural_leaves"
+  }
+}

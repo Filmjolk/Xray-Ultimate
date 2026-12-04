@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "lifecycle=dormant": {
+      "model": "tfc:block/xray/plant/red_apple_dry_leaves"
+    },
+    "lifecycle=flowering": {
+      "model": "tfc:block/xray/plant/red_apple_flowering_leaves"
+    },
+    "lifecycle=fruiting": {
+      "model": "tfc:block/xray/plant/red_apple_fruiting_leaves"
+    },
+    "lifecycle=healthy": {
+      "model": "tfc:block/xray/plant/red_apple_leaves"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "regions_unexplored:block/xray/apple_oak_leaves"
+    },
+    "age=1": {
+      "model": "regions_unexplored:block/xray/apple_oak_leaves"
+    },
+    "age=2": {
+      "model": "regions_unexplored:block/xray/apple_oak_leaves"
+    },
+    "age=3": {
+      "model": "regions_unexplored:block/xray/apple_oak_leaves"
+    },
+    "age=4": {
+      "model": "regions_unexplored:block/xray/apple_oak_leaves"
+    }
+  }
+}

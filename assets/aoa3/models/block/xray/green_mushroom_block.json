@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/template_single_face",
+  "render_type": "minecraft:solid",
+  "textures": {
+    "texture": "aoa3:block/green_mushroom_block"
+  }
+}

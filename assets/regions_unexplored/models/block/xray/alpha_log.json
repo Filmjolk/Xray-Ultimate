@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "regions_unexplored:block/alpha_oak_log_top",
+    "east": "regions_unexplored:block/alpha_oak_log",
+    "north": "regions_unexplored:block/alpha_oak_log",
+    "particle": "regions_unexplored:block/alpha_oak_log_top",
+    "south": "regions_unexplored:block/alpha_oak_log",
+    "up": "regions_unexplored:block/alpha_oak_log_top",
+    "west": "regions_unexplored:block/alpha_oak_log"
+  }
+}

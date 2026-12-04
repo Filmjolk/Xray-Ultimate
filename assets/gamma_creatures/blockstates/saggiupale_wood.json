@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "gamma_creatures:block/xray/saggiupale_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "gamma_creatures:block/xray/saggiupale_wood"
+    },
+    "axis=z": {
+      "model": "gamma_creatures:block/xray/saggiupale_wood",
+      "x": 90
+    }
+  }
+}

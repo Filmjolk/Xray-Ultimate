@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/leaves",
+  "textures": {
+    "all": "ecologics:block/red_maple_leaves"
+  }
+}

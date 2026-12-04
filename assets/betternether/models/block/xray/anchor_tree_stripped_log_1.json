@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "betternether:block/anchor_tree_stripped_log_top",
+    "east": "betternether:block/anchor_tree_stripped_log_side_1",
+    "north": "betternether:block/anchor_tree_stripped_log_side_1",
+    "particle": "betternether:block/anchor_tree_stripped_log_side_1",
+    "south": "betternether:block/anchor_tree_stripped_log_side_1",
+    "up": "betternether:block/anchor_tree_stripped_log_top",
+    "west": "betternether:block/anchor_tree_stripped_log_side_1"
+  }
+}

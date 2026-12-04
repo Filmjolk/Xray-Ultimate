@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "biomesoplenty:block/xray/null_leaves"
+      },
+      {
+        "model": "biomesoplenty:block/xray/null_leaves_alt"
+      }
+    ]
+  }
+}

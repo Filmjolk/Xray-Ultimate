@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/cube_all",
+  "textures": {
+    "all": "betternether:block/nether_sakura_log_side"
+  }
+}

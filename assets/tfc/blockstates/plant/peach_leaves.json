@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "lifecycle=dormant": {
+      "model": "tfc:block/xray/plant/peach_dry_leaves"
+    },
+    "lifecycle=flowering": {
+      "model": "tfc:block/xray/plant/peach_flowering_leaves"
+    },
+    "lifecycle=fruiting": {
+      "model": "tfc:block/xray/plant/peach_fruiting_leaves"
+    },
+    "lifecycle=healthy": {
+      "model": "tfc:block/xray/plant/peach_leaves"
+    }
+  }
+}

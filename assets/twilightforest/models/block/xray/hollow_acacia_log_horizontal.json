@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "down": "minecraft:block/acacia_log",
+    "east": "minecraft:block/acacia_log",
+    "north": "minecraft:block/acacia_log_top",
+    "particle": "minecraft:block/acacia_log",
+    "south": "minecraft:block/acacia_log_top",
+    "up": "minecraft:block/acacia_log",
+    "west": "minecraft:block/acacia_log"
+  }
+}

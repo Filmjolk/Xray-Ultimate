@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "prehistoricfauna:block/xray/taxus_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "prehistoricfauna:block/xray/taxus_log"
+    },
+    "axis=z": {
+      "model": "prehistoricfauna:block/xray/taxus_log",
+      "x": 90
+    }
+  }
+}

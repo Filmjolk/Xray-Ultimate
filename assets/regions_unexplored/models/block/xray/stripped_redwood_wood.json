@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/cube_all",
+  "textures": {
+    "all": "regions_unexplored:block/stripped_redwood_log"
+  }
+}

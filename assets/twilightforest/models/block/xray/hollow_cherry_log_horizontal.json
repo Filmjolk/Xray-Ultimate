@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "down": "minecraft:block/cherry_log",
+    "east": "minecraft:block/cherry_log",
+    "north": "minecraft:block/cherry_log_top",
+    "particle": "minecraft:block/cherry_log",
+    "south": "minecraft:block/cherry_log_top",
+    "up": "minecraft:block/cherry_log",
+    "west": "minecraft:block/cherry_log"
+  }
+}

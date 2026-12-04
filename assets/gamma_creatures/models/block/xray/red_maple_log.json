@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "solid",
+  "textures": {
+    "down": "gamma_creatures:block/redmaple_log_top",
+    "east": "gamma_creatures:block/redmaple_log_side",
+    "north": "gamma_creatures:block/redmaple_log_side",
+    "particle": "gamma_creatures:block/redmaple_log_top",
+    "south": "gamma_creatures:block/redmaple_log_side",
+    "up": "gamma_creatures:block/redmaple_log_top",
+    "west": "gamma_creatures:block/redmaple_log_side"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "down": "minecraft:block/pale_oak_log",
+    "east": "minecraft:block/pale_oak_log",
+    "north": "minecraft:block/pale_oak_log_top",
+    "particle": "minecraft:block/pale_oak_log",
+    "south": "minecraft:block/pale_oak_log_top",
+    "up": "minecraft:block/pale_oak_log",
+    "west": "minecraft:block/pale_oak_log"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "lifecycle=dormant": {
+      "model": "tfc:block/xray/plant/cherry_dry_leaves"
+    },
+    "lifecycle=flowering": {
+      "model": "tfc:block/xray/plant/cherry_flowering_leaves"
+    },
+    "lifecycle=fruiting": {
+      "model": "tfc:block/xray/plant/cherry_fruiting_leaves"
+    },
+    "lifecycle=healthy": {
+      "model": "tfc:block/xray/plant/cherry_leaves"
+    }
+  }
+}

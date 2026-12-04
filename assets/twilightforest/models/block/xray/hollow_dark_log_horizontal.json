@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "down": "twilightforest:block/dark_log",
+    "east": "twilightforest:block/dark_log",
+    "north": "twilightforest:block/dark_log_top",
+    "particle": "twilightforest:block/dark_log",
+    "south": "twilightforest:block/dark_log_top",
+    "up": "twilightforest:block/dark_log",
+    "west": "twilightforest:block/dark_log"
+  }
+}

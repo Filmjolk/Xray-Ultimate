@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "atmospheric:block/xray/crustose_wood_side_x"
+    },
+    "axis=y": {
+      "model": "atmospheric:block/xray/crustose_wood_up"
+    },
+    "axis=z": {
+      "model": "atmospheric:block/xray/crustose_wood_side_z"
+    }
+  }
+}

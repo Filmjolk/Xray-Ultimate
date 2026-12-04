@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_all",
+  "render_type": "minecraft:cutout_mipped",
+  "textures": {
+    "all": "aoa3:block/irodust_leaves"
+  }
+}

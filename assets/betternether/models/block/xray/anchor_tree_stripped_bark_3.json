@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/cube_all",
+  "textures": {
+    "all": "betternether:block/anchor_tree_stripped_log_side_3"
+  }
+}

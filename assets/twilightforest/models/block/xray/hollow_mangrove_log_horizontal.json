@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "down": "twilightforest:block/mangrove_log",
+    "east": "twilightforest:block/mangrove_log",
+    "north": "twilightforest:block/mangrove_log_top",
+    "particle": "twilightforest:block/mangrove_log",
+    "south": "twilightforest:block/mangrove_log_top",
+    "up": "twilightforest:block/mangrove_log",
+    "west": "twilightforest:block/mangrove_log"
+  }
+}

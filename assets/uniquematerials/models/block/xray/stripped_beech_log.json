@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "uniquematerials:block/stripped_beech_log_top",
+    "side": "uniquematerials:block/stripped_beech_log"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "solid",
+  "textures": {
+    "down": "unearthed_journey:block/betula_nigra_stripped_log_top",
+    "east": "unearthed_journey:block/betula_nigra_stripped_log",
+    "north": "unearthed_journey:block/betula_nigra_stripped_log",
+    "particle": "unearthed_journey:block/betula_nigra_stripped_log_top",
+    "south": "unearthed_journey:block/betula_nigra_stripped_log",
+    "up": "unearthed_journey:block/betula_nigra_stripped_log_top",
+    "west": "unearthed_journey:block/betula_nigra_stripped_log"
+  }
+}

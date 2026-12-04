@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "caverns_and_chasms:block/azalea_log",
+    "side": "caverns_and_chasms:block/azalea_log"
+  }
+}

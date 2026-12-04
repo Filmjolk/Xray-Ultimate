@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "prehistoricfauna:block/dryophyllum_log_top",
+    "side": "prehistoricfauna:block/dryophyllum_log_side"
+  }
+}

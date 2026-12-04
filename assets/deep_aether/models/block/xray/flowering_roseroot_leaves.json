@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/cube_all",
+  "textures": {
+    "all": "deep_aether:block/flowering_roseroot_leaves"
+  }
+}

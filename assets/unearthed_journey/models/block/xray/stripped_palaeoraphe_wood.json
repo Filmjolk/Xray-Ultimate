@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "render_type": "solid",
+  "textures": {
+    "down": "unearthed_journey:block/palaeoraphe_log_stripped",
+    "east": "unearthed_journey:block/palaeoraphe_log_stripped",
+    "north": "unearthed_journey:block/palaeoraphe_log_stripped",
+    "particle": "unearthed_journey:block/palaeoraphe_log_stripped",
+    "south": "unearthed_journey:block/palaeoraphe_log_stripped",
+    "up": "unearthed_journey:block/palaeoraphe_log_stripped",
+    "west": "unearthed_journey:block/palaeoraphe_log_stripped"
+  }
+}

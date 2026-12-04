@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/xray/leaves",
+  "textures": {
+    "all": "environmental:block/cheerful_plum_leaves"
+  }
+}

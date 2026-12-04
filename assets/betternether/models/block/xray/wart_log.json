@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/xray/cube",
+  "textures": {
+    "down": "betternether:block/wart_log_top",
+    "east": "betternether:block/wart_bark",
+    "north": "betternether:block/wart_bark",
+    "particle": "betternether:block/wart_bark",
+    "south": "betternether:block/wart_bark",
+    "up": "betternether:block/wart_log_top",
+    "west": "betternether:block/wart_bark"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "minecraft:block/xray/oak_leaves"
+      }
+    },
+    {
+      "apply": {
+        "model": "regions_unexplored:block/xray/flowering_leaves"
+      }
+    }
+  ]
+}

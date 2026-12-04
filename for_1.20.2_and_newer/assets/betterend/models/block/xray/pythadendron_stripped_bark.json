@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "betterend:block/pythadendron_stripped_log_side",
+    "side": "betterend:block/pythadendron_stripped_log_side"
+  }
+}

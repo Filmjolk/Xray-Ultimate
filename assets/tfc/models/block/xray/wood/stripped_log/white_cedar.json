@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/xray/cube_column",
+  "textures": {
+    "end": "tfc:block/wood/stripped_log_top/white_cedar",
+    "side": "tfc:block/wood/stripped_log/white_cedar"
+  }
+}

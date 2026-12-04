@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "upgrade_aquatic:block/xray/stripped_driftwood_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "upgrade_aquatic:block/xray/stripped_driftwood_log"
+    },
+    "axis=z": {
+      "model": "upgrade_aquatic:block/xray/stripped_driftwood_log",
+      "x": 90
+    }
+  }
+}
